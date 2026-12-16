@@ -1777,6 +1777,10 @@
               var msg = document.getElementById(kind + '-' + key + '-msg');
               if (msg) msg.classList.remove('show');
             }
+            var nameFilled = (document.getElementById(kind + '-name').value || '').trim().length > 0;
+            var phoneFilled = (document.getElementById(kind + '-phone').value || '').trim().length > 0;
+            var statusEl = document.getElementById(kind + '-status');
+            if (statusEl && nameFilled && phoneFilled) statusEl.classList.remove('show');
           });
         });
       });
