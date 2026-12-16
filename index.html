@@ -131,6 +131,8 @@
 
     .header-cta:hover { background: rgba(212, 175, 55, 0.18); }
 
+    .header-cta .cta-short { display: none; }
+
     @media (min-width: 1024px) {
       .nav-links { display: flex; }
     }
@@ -911,6 +913,8 @@
       .brand-ko { font-size: 15.5px; }
       .brand-en { font-size: 8.5px; letter-spacing: 0.16em; margin-top: 4px; }
       .header-cta { padding: 9px 13px; font-size: 12.5px; }
+      .header-cta .cta-num { display: none; }
+      .header-cta .cta-short { display: inline; }
       .hero { padding: 48px 0 46px; }
       .hero-mark { width: 88px; height: 88px; }
       .hero-lead { font-size: 14.5px; }
@@ -942,7 +946,7 @@
         <a href="#apply">매입 접수</a>
         <a href="#locations">영업소</a>
       </nav>
-      <a href="tel:010-2691-4296" class="header-cta">010-2691-4296</a>
+      <a href="tel:010-2691-4296" class="header-cta"><span class="cta-num">010-2691-4296</span><span class="cta-short">전화 상담</span></a>
     </div>
   </header>
 
