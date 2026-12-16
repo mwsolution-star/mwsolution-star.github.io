@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>엠더블유솔루션 | 폐초경·특수금속 전문 매입</title>
-  <meta name="description" content="폐초경(엔드밀·인서트·덩어리·링비트)·하이스·특수금속 전문 매입 엠더블유솔루션. 오늘의 매입 단가 확인, 예상 견적 계산, 경기·영남 당일 출장 및 내방·전국 택배 매입." />
+  <meta name="description" content="폐초경(엔드밀·인서트·덩어리·링비트)·하이스·특수금속 전문 매입 엠더블유솔루션. 오늘의 매입 단가 확인, 예상 견적 계산, 경기·영남 당일 출장 및 내방·전국 택배 접수." />
   <meta name="theme-color" content="#0b0c0f" />
   <link rel="icon" type="image/png" href="mw-logo.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="엠더블유솔루션 | 폐초경·특수금속 전문 매입" />
-  <meta property="og:description" content="폐초경(엔드밀·인서트·덩어리·링비트)·하이스·특수금속 전문 매입 엠더블유솔루션. 오늘의 매입 단가 확인, 예상 견적 계산, 경기·영남 당일 출장 및 내방·전국 택배 매입." />
+  <meta property="og:description" content="폐초경(엔드밀·인서트·덩어리·링비트)·하이스·특수금속 전문 매입 엠더블유솔루션. 오늘의 매입 단가 확인, 예상 견적 계산, 경기·영남 당일 출장 및 내방·전국 택배 접수." />
   <meta property="og:url" content="https://mwsolution.kr/" />
   <meta property="og:image" content="https://mwsolution.kr/mw-logo.png" />
   <meta property="og:site_name" content="엠더블유솔루션" />
@@ -17,332 +17,338 @@
   <meta name="twitter:card" content="summary" />
   <style>
     :root {
-      --bg: #0c0e12;
-      --surface: #141820;
-      --surface-2: #1b202b;
-      --border: rgba(212, 175, 55, 0.22);
-      --border-soft: rgba(255, 255, 255, 0.08);
+      --bg: #0b0c0f;
+      --surface: #12151b;
+      --surface-2: #1a1e26;
+      --border: rgba(212, 175, 55, 0.28);
+      --border-soft: rgba(255, 255, 255, 0.07);
       --gold: #d4af37;
       --gold-light: #f0d57a;
-      --gold-dim: rgba(212, 175, 55, 0.12);
-      --text: #f3f4f6;
-      --text-muted: #9ca3af;
-      --text-dim: #6b7280;
-      --ok: #34d399;
-      --radius: 16px;
-      --max-w: 1080px;
+      --gold-dim: rgba(212, 175, 55, 0.1);
+      --text: #f4f5f7;
+      --text-muted: #a2a8b3;
+      --text-dim: #6f7580;
+      --ok: #3ddc97;
+      --danger: #f97362;
+      --radius: 14px;
+      --max-w: 1120px;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
-      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
       -webkit-font-smoothing: antialiased;
-      padding-bottom: calc(84px + env(safe-area-inset-bottom));
+      padding-bottom: calc(78px + env(safe-area-inset-bottom));
+      word-break: keep-all;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+    a { color: inherit; text-decoration: none; }
 
     .container {
       width: 100%;
       max-width: var(--max-w);
       margin: 0 auto;
-      padding: 0 20px;
+      padding: 0 22px;
     }
 
-    /* Header */
-    header {
+    /* ---------- Header ---------- */
+    .site-header {
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(12, 14, 18, 0.9);
-      backdrop-filter: blur(12px);
+      background: rgba(11, 12, 15, 0.92);
+      backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border-soft);
     }
 
-    .nav {
+    .header-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 64px;
-      gap: 12px;
+      gap: 22px;
+      height: 84px;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 14px;
       min-width: 0;
-    }
-
-    .brand img {
-      width: 36px;
-      height: 36px;
-      object-fit: contain;
-      border-radius: 8px;
       flex-shrink: 0;
     }
 
-    .brand-text {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.15;
+    .brand-mark {
+      width: 58px;
+      height: 58px;
+      object-fit: contain;
+      flex-shrink: 0;
+      display: block;
     }
 
-    .brand-name {
-      font-size: 16px;
+    .brand-words { display: flex; flex-direction: column; line-height: 1.1; }
+
+    .brand-ko {
+      font-size: 18px;
       font-weight: 800;
       letter-spacing: -0.02em;
       color: #fff;
     }
 
-    .brand-sub {
-      font-size: 11px;
-      color: var(--gold);
-      letter-spacing: 0.08em;
+    .brand-en {
+      margin-top: 5px;
+      font-size: 10px;
       font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.22em;
     }
 
-    .nav-links {
-      display: none;
-      gap: 22px;
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--text-muted);
-    }
+    .nav-links { display: none; gap: 24px; font-size: 13.5px; font-weight: 600; color: var(--text-muted); }
 
-    .nav-links a:hover {
-      color: var(--gold-light);
-    }
+    .nav-links a { padding: 6px 0; border-bottom: 1px solid transparent; }
+    .nav-links a:hover { color: var(--gold-light); border-bottom-color: var(--gold); }
 
-    .nav-cta {
+    .header-cta {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      padding: 8px 14px;
-      border-radius: 999px;
-      background: var(--gold);
-      color: #111;
-      font-size: 13px;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--gold-dim);
+      color: var(--gold-light);
+      font-size: 13.5px;
       font-weight: 800;
+      letter-spacing: -0.01em;
       white-space: nowrap;
       flex-shrink: 0;
     }
 
-    @media (min-width: 768px) {
-      .nav-links {
-        display: flex;
-      }
+    .header-cta:hover { background: rgba(212, 175, 55, 0.18); }
+
+    @media (min-width: 1024px) {
+      .nav-links { display: flex; }
     }
 
-    /* Hero */
+    /* ---------- Hero ---------- */
     .hero {
       position: relative;
-      padding: 52px 0 42px;
+      padding: 74px 0 66px;
+      text-align: center;
       background:
-        radial-gradient(640px 320px at 85% 0%, rgba(212, 175, 55, 0.15), transparent 70%),
-        radial-gradient(480px 240px at 10% 35%, rgba(52, 211, 153, 0.05), transparent 70%);
+        radial-gradient(760px 380px at 50% -6%, rgba(212, 175, 55, 0.16), transparent 72%),
+        radial-gradient(520px 260px at 12% 60%, rgba(255, 255, 255, 0.03), transparent 70%);
       border-bottom: 1px solid var(--border-soft);
     }
 
-    .badge {
-      display: inline-flex;
+    .hero-lockup {
+      display: flex;
+      flex-direction: column;
       align-items: center;
-      gap: 8px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: var(--gold-dim);
+      gap: 16px;
+      margin-bottom: 30px;
+    }
+
+    .hero-mark {
+      width: 112px;
+      height: 112px;
+      object-fit: contain;
+      display: block;
+      filter: drop-shadow(0 10px 26px rgba(212, 175, 55, 0.22));
+    }
+
+    .hero-wordmark { display: flex; flex-direction: column; align-items: center; line-height: 1.1; }
+
+    .hero-ko {
+      font-size: clamp(22px, 3vw, 27px);
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: #fff;
+    }
+
+    .hero-en {
+      margin-top: 8px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.34em;
+      color: var(--gold);
+    }
+
+    .hero-kicker {
+      display: inline-block;
+      padding: 6px 14px;
       border: 1px solid var(--border);
+      border-radius: 999px;
       color: var(--gold-light);
       font-size: 12px;
       font-weight: 700;
-      margin-bottom: 16px;
-    }
-
-    .badge-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--ok);
-      box-shadow: 0 0 8px var(--ok);
+      letter-spacing: 0.04em;
+      margin-bottom: 22px;
     }
 
     .hero h1 {
-      font-size: clamp(28px, 5vw, 44px);
+      font-size: clamp(26px, 4.2vw, 42px);
       font-weight: 800;
-      line-height: 1.22;
-      letter-spacing: -0.03em;
-      margin-bottom: 14px;
+      line-height: 1.32;
+      letter-spacing: -0.035em;
+      margin: 0 auto 18px;
+      max-width: 760px;
     }
 
-    .hero h1 span {
-      color: var(--gold-light);
-    }
+    .hero h1 span { color: var(--gold-light); }
 
-    .hero p {
-      font-size: 15px;
+    .hero-lead {
+      font-size: 15.5px;
       color: var(--text-muted);
-      max-width: 600px;
-      margin-bottom: 24px;
+      max-width: 640px;
+      margin: 0 auto 32px;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 30px;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 34px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 15px 26px;
+      border-radius: 11px;
+      font-size: 15px;
+      font-weight: 800;
+      border: 1px solid transparent;
+      cursor: pointer;
+      letter-spacing: -0.01em;
     }
 
     .btn-primary {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 14px 22px;
-      border-radius: 12px;
       background: linear-gradient(135deg, var(--gold-light), var(--gold));
-      color: #111;
-      font-weight: 800;
-      font-size: 15px;
-      border: none;
-      cursor: pointer;
+      color: #17130a;
+      box-shadow: 0 10px 26px rgba(212, 175, 55, 0.18);
     }
 
-    .btn-secondary {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 14px 20px;
-      border-radius: 12px;
-      background: var(--surface-2);
-      border: 1px solid var(--border-soft);
+    .btn-ghost {
+      background: transparent;
+      border-color: var(--border);
       color: var(--text);
-      font-weight: 700;
-      font-size: 15px;
-      cursor: pointer;
     }
 
-    .hero-stats {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
+    .btn-ghost:hover { border-color: var(--gold); color: var(--gold-light); }
+
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px 26px;
+      list-style: none;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-dim);
     }
 
-    .stat-card {
-      background: var(--surface);
-      border: 1px solid var(--border-soft);
-      border-radius: 14px;
-      padding: 14px 12px;
+    .trust-row li { position: relative; padding-left: 16px; }
+
+    .trust-row li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--gold);
+      opacity: 0.75;
     }
 
-    .stat-label {
-      font-size: 12px;
-      color: var(--text-muted);
-      margin-bottom: 4px;
+    .hero-channels {
+      margin-top: 26px;
+      font-size: 12.5px;
+      color: var(--text-dim);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 6px 14px;
     }
 
-    .stat-value {
-      font-size: clamp(14px, 2.8vw, 19px);
-      font-weight: 800;
-      color: var(--gold-light);
-    }
+    .hero-channels a { color: var(--text-muted); font-weight: 700; border-bottom: 1px solid var(--border-soft); padding-bottom: 2px; }
+    .hero-channels a:hover { color: var(--gold-light); border-bottom-color: var(--gold); }
 
-    /* Section */
-    section {
-      padding: 42px 0;
-      border-bottom: 1px solid var(--border-soft);
-    }
+    /* ---------- Sections ---------- */
+    section { padding: 62px 0; border-bottom: 1px solid var(--border-soft); scroll-margin-top: 92px; }
 
     .sec-head {
       display: flex;
       flex-wrap: wrap;
       align-items: flex-end;
       justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 20px;
+      gap: 8px 16px;
+      margin-bottom: 26px;
     }
 
     .sec-kicker {
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 700;
       color: var(--gold);
-      letter-spacing: 0.08em;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
-      margin-bottom: 4px;
+      margin-bottom: 8px;
     }
 
     .sec-title {
-      font-size: 22px;
+      font-size: clamp(20px, 2.4vw, 25px);
       font-weight: 800;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.025em;
     }
 
-    .sec-note {
-      font-size: 13px;
+    .sec-sub {
+      margin-top: 6px;
+      font-size: 13.5px;
       color: var(--text-muted);
     }
 
-    /* Price Grid (올메탈 스타일 단가 보드) */
-    .price-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
+    .sec-note { font-size: 13px; color: var(--text-muted); text-align: right; }
+
+    .sec-link {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--gold);
+      white-space: nowrap;
     }
 
-    @media (min-width: 640px) {
-      .price-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
+    .sec-link:hover { color: var(--gold-light); }
 
-    @media (min-width: 900px) {
-      .price-grid {
-        grid-template-columns: repeat(3, 1fr);
-      }
-    }
+    /* ---------- Price board ---------- */
+    .price-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+
+    @media (min-width: 640px) { .price-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 900px) { .price-grid { grid-template-columns: repeat(3, 1fr); } }
 
     .price-card {
       background: var(--surface);
       border: 1px solid var(--border-soft);
       border-radius: var(--radius);
-      padding: 18px;
+      padding: 20px;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      gap: 10px;
+      gap: 12px;
     }
 
-    .price-card.featured {
-      border-color: var(--border);
-      background: linear-gradient(180deg, rgba(212, 175, 55, 0.08), var(--surface));
-    }
+    .price-card.featured { border-color: var(--border); }
 
-    .price-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
+    .price-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 
-    .item-name {
-      font-size: 17px;
-      font-weight: 800;
-    }
+    .item-name { font-size: 16px; font-weight: 800; letter-spacing: -0.02em; }
 
     .item-tag {
       font-size: 11px;
@@ -354,282 +360,379 @@
       white-space: nowrap;
     }
 
-    .item-tag.gold {
-      background: var(--gold-dim);
-      color: var(--gold-light);
-    }
+    .item-tag.gold { background: var(--gold-dim); color: var(--gold-light); }
 
     .price-val {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 26px;
+      font-family: 'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, monospace;
+      font-size: 27px;
       font-weight: 800;
       color: #fff;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.03em;
     }
 
-    .price-val small {
-      font-size: 13px;
-      font-weight: 500;
-      color: var(--text-muted);
-      margin-left: 4px;
-    }
+    .price-val small { font-size: 12.5px; font-weight: 500; color: var(--text-muted); margin-left: 5px; }
 
-    .item-desc {
-      font-size: 13px;
-      color: var(--text-muted);
-    }
+    .price-val.ask { font-size: 17px; font-weight: 700; color: var(--text-muted); letter-spacing: -0.01em; padding: 5px 0; }
+
+    .item-desc { font-size: 13px; color: var(--text-muted); }
 
     .notice-box {
       margin-top: 16px;
-      padding: 14px 16px;
+      padding: 15px 18px;
       border-radius: 12px;
-      background: rgba(212, 175, 55, 0.07);
+      background: var(--gold-dim);
       border: 1px solid var(--border);
       font-size: 13px;
-      color: #e5e7eb;
+      color: #e7e9ec;
+      line-height: 1.6;
     }
 
-    /* Calculator */
+    /* ---------- Calculator ---------- */
     .calc-box {
       background: var(--surface);
-      border: 1px solid var(--border);
+      border: 1px solid var(--border-soft);
       border-radius: var(--radius);
-      padding: 22px;
+      padding: 24px;
       display: grid;
       grid-template-columns: 1fr;
-      gap: 20px;
+      gap: 22px;
     }
 
     @media (min-width: 768px) {
-      .calc-box {
-        grid-template-columns: 1.2fr 0.8fr;
-        align-items: center;
-      }
+      .calc-box { grid-template-columns: 1.15fr 0.85fr; align-items: center; }
     }
 
     .field-label {
       display: block;
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 700;
       color: var(--text-muted);
-      margin-bottom: 8px;
+      margin-bottom: 9px;
+      letter-spacing: 0.01em;
     }
 
-    .chip-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 16px;
-    }
+    .chip-group { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
 
     .chip {
-      padding: 8px 12px;
-      border-radius: 10px;
+      padding: 9px 13px;
+      border-radius: 9px;
       background: var(--surface-2);
       border: 1px solid var(--border-soft);
       color: var(--text-muted);
       font-size: 13px;
       font-weight: 700;
       cursor: pointer;
+      font-family: inherit;
     }
 
-    .chip.active {
-      background: var(--gold-dim);
-      border-color: var(--gold);
-      color: var(--gold-light);
-    }
+    .chip.active { background: var(--gold-dim); border-color: var(--gold); color: var(--gold-light); }
 
-    .weight-row {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
+    .weight-row { display: flex; align-items: center; gap: 10px; }
 
     .weight-input {
       width: 100%;
-      padding: 12px 14px;
-      border-radius: 12px;
+      padding: 13px 15px;
+      border-radius: 10px;
       background: var(--bg);
       border: 1px solid var(--border-soft);
       color: #fff;
-      font-family: 'JetBrains Mono', monospace;
+      font-family: 'SFMono-Regular', ui-monospace, Menlo, monospace;
       font-size: 18px;
       font-weight: 700;
       outline: none;
     }
 
-    .weight-input:focus {
-      border-color: var(--gold);
-    }
+    .weight-input:focus { border-color: var(--gold); }
 
-    .calc-result {
-      background: var(--bg);
-      border: 1px solid var(--border-soft);
-      border-radius: 14px;
-      padding: 20px;
-    }
+    .calc-result { background: var(--bg); border: 1px solid var(--border-soft); border-radius: 12px; padding: 22px; }
 
-    .calc-res-label {
-      font-size: 12px;
-      color: var(--text-muted);
-      margin-bottom: 6px;
-    }
+    .calc-res-label { font-size: 12px; color: var(--text-muted); margin-bottom: 8px; }
 
     .calc-res-amount {
-      font-family: 'JetBrains Mono', monospace;
+      font-family: 'SFMono-Regular', ui-monospace, Menlo, monospace;
       font-size: 30px;
       font-weight: 800;
       color: var(--gold-light);
-      margin-bottom: 8px;
+      margin-bottom: 10px;
+      letter-spacing: -0.03em;
     }
 
-    .calc-res-sub {
-      font-size: 12px;
-      color: var(--text-muted);
-      line-height: 1.5;
+    .calc-res-sub { font-size: 12px; color: var(--text-muted); line-height: 1.55; }
+
+    /* ---------- Items ---------- */
+    .cat-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+
+    @media (min-width: 768px) { .cat-grid { grid-template-columns: repeat(3, 1fr); } }
+
+    .cat-card { background: var(--surface); border: 1px solid var(--border-soft); border-radius: var(--radius); padding: 22px; }
+
+    .cat-title { font-size: 16.5px; font-weight: 800; color: var(--gold-light); margin-bottom: 12px; letter-spacing: -0.02em; }
+
+    .cat-list { list-style: none; display: flex; flex-direction: column; gap: 7px; font-size: 13px; color: var(--text-muted); }
+    .cat-list li strong { color: var(--text); font-weight: 700; }
+
+    /* ---------- Process ---------- */
+    .steps { display: grid; grid-template-columns: 1fr; gap: 12px; }
+
+    @media (min-width: 768px) { .steps { grid-template-columns: repeat(5, 1fr); } }
+
+    .step { background: var(--surface); border: 1px solid var(--border-soft); border-radius: var(--radius); padding: 20px 17px; }
+
+    .step-num {
+      font-family: 'SFMono-Regular', ui-monospace, Menlo, monospace;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--gold);
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
     }
 
-    /* Purchase Items (강남특수금속 스타일 품목 분류) */
-    .cat-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-    }
+    .step-title { font-size: 15px; font-weight: 800; margin-bottom: 7px; letter-spacing: -0.02em; }
+    .step-desc { font-size: 12.5px; color: var(--text-muted); line-height: 1.6; }
 
-    @media (min-width: 768px) {
-      .cat-grid {
-        grid-template-columns: repeat(3, 1fr);
-      }
-    }
+    /* ---------- Stories ---------- */
+    .story-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
 
-    .cat-card {
+    @media (min-width: 700px) { .story-grid { grid-template-columns: repeat(2, 1fr); } }
+
+    .story-card {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
       background: var(--surface);
       border: 1px solid var(--border-soft);
       border-radius: var(--radius);
       padding: 20px;
+      transition: border-color 0.16s ease, transform 0.16s ease;
     }
 
-    .cat-title {
-      font-size: 17px;
-      font-weight: 800;
-      color: var(--gold-light);
-      margin-bottom: 10px;
-    }
-
-    .cat-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      font-size: 13px;
-      color: var(--text-muted);
-    }
-
-    .cat-list li strong {
-      color: var(--text);
-    }
-
-    /* Steps (강남특수금속 5단계 매입절차) */
-    .steps {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-    }
-
-    @media (min-width: 768px) {
-      .steps {
-        grid-template-columns: repeat(5, 1fr);
-      }
-    }
-
-    .step {
-      background: var(--surface);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius);
-      padding: 18px 16px;
-    }
-
-    .step-num {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 12px;
-      font-weight: 800;
-      color: var(--gold);
-      margin-bottom: 8px;
-    }
-
-    .step-title {
-      font-size: 15px;
-      font-weight: 800;
-      margin-bottom: 6px;
-    }
-
-    .step-desc {
-      font-size: 13px;
-      color: var(--text-muted);
-    }
-
-    /* Field Stories (올메탈 현장 스토리 스타일) */
-    .story-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-    }
-
-    @media (min-width: 768px) {
-      .story-grid {
-        grid-template-columns: repeat(3, 1fr);
-      }
-    }
-
-    .story-card {
-      background: var(--surface);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius);
-      padding: 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
+    .story-card:hover { border-color: var(--border); transform: translateY(-2px); }
 
     .story-meta {
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 10px;
       font-size: 12px;
       color: var(--gold);
       font-weight: 700;
     }
 
-    .story-title {
-      font-size: 16px;
+    .story-meta .kg { color: var(--text-muted); font-weight: 700; }
+
+    .story-title { font-size: 16px; font-weight: 800; line-height: 1.4; letter-spacing: -0.02em; }
+    .story-desc { font-size: 13px; color: var(--text-muted); }
+
+    .story-link {
+      margin-top: auto;
+      padding-top: 13px;
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12.5px;
       font-weight: 800;
-      line-height: 1.35;
+      color: var(--gold-light);
     }
 
-    .story-desc {
-      font-size: 13px;
+    .story-link .arrow { color: var(--gold); }
+
+    /* ---------- Apply (forms) ---------- */
+    .apply-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .tab {
+      appearance: none;
+      border: none;
+      background: transparent;
       color: var(--text-muted);
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      padding: 18px 12px;
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
     }
 
-    /* Locations */
-    .loc-grid {
+    .tab.active { color: var(--gold-light); border-bottom-color: var(--gold); background: rgba(212, 175, 55, 0.06); }
+
+    .tab-panel { display: none; padding: 26px 24px 28px; }
+    .tab-panel.active { display: block; }
+
+    .form-lead {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 20px;
+    }
+
+    .form-lead strong { font-size: 15.5px; font-weight: 800; }
+    .form-lead span { font-size: 12.5px; color: var(--text-muted); }
+
+    .field { margin-bottom: 18px; }
+
+    .field-label .req { color: var(--gold); margin-left: 3px; }
+    .field-label .opt { color: var(--text-dim); font-weight: 600; margin-left: 4px; }
+
+    .input,
+    .select,
+    .textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--bg);
+      border: 1px solid var(--border-soft);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 14.5px;
+      outline: none;
+    }
+
+    .input::placeholder, .textarea::placeholder { color: var(--text-dim); }
+
+    .input:focus, .select:focus, .textarea:focus { border-color: var(--gold); }
+
+    .select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--text-muted) 50%), linear-gradient(135deg, var(--text-muted) 50%, transparent 50%); background-position: calc(100% - 19px) 21px, calc(100% - 14px) 21px; background-size: 5px 5px, 5px 5px; background-repeat: no-repeat; }
+
+    .textarea { min-height: 84px; resize: vertical; line-height: 1.6; }
+
+    .input.invalid, .select.invalid, .textarea.invalid { border-color: var(--danger); }
+
+    .field-msg { display: none; margin-top: 6px; font-size: 12px; color: var(--danger); font-weight: 600; }
+    .field-msg.show { display: block; }
+
+    .field-row { display: grid; grid-template-columns: 1fr; gap: 18px; }
+
+    @media (min-width: 640px) { .field-row { grid-template-columns: 1fr 1fr; } }
+
+    .branch-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 20px; }
+
+    @media (min-width: 640px) { .branch-grid { grid-template-columns: 1fr 1fr; } }
+
+    .branch-card {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background: var(--bg);
+      border: 1px solid var(--border-soft);
+      border-radius: 11px;
+      padding: 14px 15px;
+    }
+
+    .branch-card:has(input:checked) { border-color: var(--gold); background: rgba(212, 175, 55, 0.07); }
+
+    .branch-main { display: flex; align-items: flex-start; gap: 10px; cursor: pointer; }
+
+    .branch-main input { margin-top: 3px; accent-color: var(--gold); width: 16px; height: 16px; flex-shrink: 0; }
+
+    .branch-name { display: block; font-size: 14px; font-weight: 800; color: #fff; }
+    .branch-addr { display: block; margin-top: 3px; font-size: 12.5px; color: var(--text-muted); line-height: 1.5; }
+
+    .copy-addr {
+      align-self: flex-start;
+      margin-left: 26px;
+      padding: 6px 10px;
+      border-radius: 7px;
+      border: 1px solid var(--border-soft);
+      background: var(--surface-2);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .copy-addr:hover { border-color: var(--gold); color: var(--gold-light); }
+
+    .form-actions { display: flex; flex-direction: column; gap: 10px; margin-top: 24px; }
+
+    .btn-send {
+      width: 100%;
+      padding: 16px 20px;
+      border-radius: 11px;
+      border: none;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: #17130a;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      letter-spacing: -0.01em;
+    }
+
+    .btn-copy {
+      width: 100%;
+      padding: 14px 20px;
+      border-radius: 11px;
+      border: 1px solid var(--border-soft);
+      background: var(--surface-2);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-copy:hover { border-color: var(--gold); color: var(--gold-light); }
+
+    .send-hint {
+      display: none;
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--gold-dim);
+      border: 1px solid var(--border);
+      font-size: 12.5px;
+      color: #eadfbf;
+      line-height: 1.55;
+    }
+
+    .send-hint.show { display: block; }
+
+    .form-status { margin-top: 12px; font-size: 12.5px; color: var(--danger); font-weight: 700; display: none; }
+    .form-status.show { display: block; }
+
+    .apply-help {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 14px;
+      gap: 12px;
+      margin-top: 14px;
     }
 
-    @media (min-width: 768px) {
-      .loc-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
+    @media (min-width: 768px) { .apply-help { grid-template-columns: 1fr 1fr; } }
 
-    .loc-card {
+    .help-card {
       background: var(--surface);
       border: 1px solid var(--border-soft);
-      border-radius: var(--radius);
-      padding: 20px;
+      border-radius: 12px;
+      padding: 16px 18px;
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.65;
     }
+
+    .help-card strong { display: block; margin-bottom: 5px; color: var(--text); font-size: 13.5px; font-weight: 800; }
+
+    /* ---------- Locations ---------- */
+    .loc-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+
+    @media (min-width: 768px) { .loc-grid { grid-template-columns: repeat(2, 1fr); } }
+
+    .loc-card { background: var(--surface); border: 1px solid var(--border-soft); border-radius: var(--radius); padding: 22px; }
 
     .loc-badge {
       display: inline-block;
@@ -639,151 +742,32 @@
       background: var(--gold-dim);
       padding: 4px 9px;
       border-radius: 6px;
-      margin-bottom: 10px;
-    }
-
-    .loc-name {
-      font-size: 18px;
-      font-weight: 800;
-      margin-bottom: 6px;
-    }
-
-    .loc-addr {
-      font-size: 14px;
-      color: var(--text-muted);
       margin-bottom: 12px;
     }
+
+    .loc-name { font-size: 17.5px; font-weight: 800; margin-bottom: 7px; letter-spacing: -0.02em; }
+    .loc-addr { font-size: 13.5px; color: var(--text-muted); margin-bottom: 14px; line-height: 1.65; }
 
     .loc-tel {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      font-family: 'JetBrains Mono', monospace;
+      gap: 7px;
+      font-family: 'SFMono-Regular', ui-monospace, Menlo, monospace;
       font-size: 15px;
       font-weight: 700;
       color: #fff;
-      padding: 8px 14px;
-      border-radius: 10px;
+      padding: 9px 14px;
+      border-radius: 9px;
       background: var(--surface-2);
       border: 1px solid var(--border-soft);
-    }
-
-    /* FAQ */
-    .faq-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .faq-item {
-      background: var(--surface);
-      border: 1px solid var(--border-soft);
-      border-radius: 14px;
-      overflow: hidden;
-    }
-
-    .faq-q {
-      width: 100%;
-      text-align: left;
-      background: none;
-      border: none;
-      color: #fff;
-      padding: 16px 18px;
-      font-size: 15px;
-      font-weight: 700;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      cursor: pointer;
-    }
-
-    .faq-a {
-      display: none;
-      padding: 0 18px 16px;
-      font-size: 14px;
-      color: var(--text-muted);
-    }
-
-    .faq-item.open .faq-a {
-      display: block;
-    }
-
-    .faq-item.open .faq-icon {
-      transform: rotate(45deg);
-      color: var(--gold);
-    }
-
-    .faq-icon {
-      font-size: 18px;
-      color: var(--text-muted);
-      transition: transform 0.2s;
-      flex-shrink: 0;
-    }
-
-    /* Channel & map links */
-    .hero-channels {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      margin-top: 18px;
-    }
-
-    .hero-channels-label {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--text-dim);
-      letter-spacing: 0.06em;
-      margin-right: 2px;
-    }
-
-    .channel-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 9px 14px;
-      border-radius: 10px;
-      background: var(--surface);
-      border: 1px solid var(--border-soft);
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--text);
-    }
-
-    .channel-btn:hover {
-      border-color: var(--gold);
-      color: var(--gold-light);
-    }
-
-    .channel-ic {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 20px;
-      height: 20px;
-      border-radius: 6px;
-      font-size: 11px;
-      font-weight: 800;
-      flex-shrink: 0;
-    }
-
-    .channel-btn.naver .channel-ic {
-      background: #03c75a;
-      color: #fff;
-    }
-
-    .channel-btn.daangn .channel-ic {
-      background: #ff6f0f;
-      color: #fff;
     }
 
     .loc-links {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-top: 14px;
-      padding-top: 14px;
+      margin-top: 15px;
+      padding-top: 15px;
       border-top: 1px solid var(--border-soft);
     }
 
@@ -792,18 +776,15 @@
       align-items: center;
       gap: 6px;
       padding: 8px 12px;
-      border-radius: 10px;
+      border-radius: 9px;
       background: var(--surface-2);
       border: 1px solid var(--border-soft);
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 700;
       color: var(--text-muted);
     }
 
-    .map-btn:hover {
-      border-color: var(--gold);
-      color: var(--gold-light);
-    }
+    .map-btn:hover { border-color: var(--gold); color: var(--gold-light); }
 
     .map-ic {
       display: inline-flex;
@@ -817,28 +798,12 @@
       flex-shrink: 0;
     }
 
-    .map-ic.naver {
-      background: #03c75a;
-      color: #fff;
-    }
+    .map-ic.naver { background: #03c75a; color: #fff; }
+    .map-ic.kakao { background: #fee500; color: #3c1e1e; }
 
-    .map-ic.kakao {
-      background: #fee500;
-      color: #3c1e1e;
-    }
+    .channel-strip { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 14px; }
 
-    .channel-strip {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-      margin-top: 14px;
-    }
-
-    @media (min-width: 640px) {
-      .channel-strip {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
+    @media (min-width: 640px) { .channel-strip { grid-template-columns: 1fr 1fr; } }
 
     .channel-card {
       display: flex;
@@ -850,187 +815,177 @@
       padding: 16px 18px;
     }
 
-    .channel-card:hover {
-      border-color: var(--gold);
-    }
+    .channel-card:hover { border-color: var(--border); }
 
-    .channel-card .channel-ic {
+    .channel-ic {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       width: 34px;
       height: 34px;
       border-radius: 10px;
       font-size: 15px;
-    }
-
-    .channel-card.naver .channel-ic {
-      background: #03c75a;
-      color: #fff;
-    }
-
-    .channel-card.daangn .channel-ic {
-      background: #ff6f0f;
-      color: #fff;
-    }
-
-    .channel-text {
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-    }
-
-    .channel-name {
-      font-size: 15px;
       font-weight: 800;
-      color: #fff;
-    }
-
-    .channel-desc {
-      font-size: 12px;
-      color: var(--text-muted);
-    }
-
-    .channel-go {
-      margin-left: auto;
-      color: var(--gold);
-      font-size: 13px;
-      font-weight: 800;
-      white-space: nowrap;
       flex-shrink: 0;
     }
 
-    /* Footer */
-    .foot-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 8px 16px;
-      margin-top: 14px;
-      font-size: 12px;
-    }
+    .channel-card.naver .channel-ic { background: #03c75a; color: #fff; }
+    .channel-card.daangn .channel-ic { background: #ff6f0f; color: #fff; }
 
-    .foot-links a {
-      color: var(--text-muted);
+    .channel-text { display: flex; flex-direction: column; min-width: 0; }
+    .channel-name { font-size: 14.5px; font-weight: 800; color: #fff; }
+    .channel-desc { font-size: 12px; color: var(--text-muted); }
+
+    .channel-go { margin-left: auto; color: var(--gold); font-size: 12.5px; font-weight: 800; white-space: nowrap; flex-shrink: 0; }
+
+    /* ---------- FAQ ---------- */
+    .faq-list { display: flex; flex-direction: column; gap: 10px; }
+
+    .faq-item { background: var(--surface); border: 1px solid var(--border-soft); border-radius: 12px; overflow: hidden; }
+
+    .faq-q {
+      width: 100%;
+      text-align: left;
+      background: none;
+      border: none;
+      color: #fff;
+      padding: 17px 20px;
+      font-family: inherit;
+      font-size: 14.5px;
       font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      letter-spacing: -0.01em;
     }
 
-    .foot-links a:hover {
-      color: var(--gold-light);
-    }
+    .faq-a { display: none; padding: 0 20px 17px; font-size: 13.5px; color: var(--text-muted); line-height: 1.7; }
 
-    footer {
-      padding: 28px 0;
-      font-size: 12px;
-      color: var(--text-dim);
-      text-align: center;
-    }
+    .faq-item.open .faq-a { display: block; }
+    .faq-item.open .faq-icon { transform: rotate(45deg); color: var(--gold); }
 
-    /* Bottom Floating Bar */
+    .faq-icon { font-size: 18px; color: var(--text-muted); transition: transform 0.2s; flex-shrink: 0; }
+
+    /* ---------- Footer ---------- */
+    footer { padding: 34px 0 30px; font-size: 12px; color: var(--text-dim); text-align: center; line-height: 1.8; }
+
+    .foot-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 16px; margin-top: 16px; font-size: 12px; }
+    .foot-links a { color: var(--text-muted); font-weight: 700; }
+    .foot-links a:hover { color: var(--gold-light); }
+
+    /* ---------- Bottom bar ---------- */
     .bottom-bar {
       position: fixed;
       left: 0;
       right: 0;
       bottom: 0;
       z-index: 50;
-      background: rgba(12, 14, 18, 0.94);
+      background: rgba(11, 12, 15, 0.95);
       backdrop-filter: blur(12px);
       border-top: 1px solid var(--border-soft);
       padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
     }
 
-    .bottom-inner {
-      max-width: var(--max-w);
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
+    .bottom-inner { max-width: var(--max-w); margin: 0 auto; display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 10px; }
 
     .bottom-inner a {
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 6px;
-      padding: 12px 10px;
-      border-radius: 12px;
+      padding: 13px 10px;
+      border-radius: 11px;
       font-size: 14px;
       font-weight: 800;
     }
 
-    .bar-call {
-      background: linear-gradient(135deg, var(--gold-light), var(--gold));
-      color: #111;
-    }
+    .bar-call { background: var(--surface-2); border: 1px solid var(--border-soft); color: #fff; }
+    .bar-apply { background: linear-gradient(135deg, var(--gold-light), var(--gold)); color: #17130a; }
 
-    .bar-quote {
-      background: var(--surface-2);
-      border: 1px solid var(--border-soft);
-      color: #fff;
+    /* ---------- Mobile ---------- */
+    @media (max-width: 767px) {
+      .header-inner { height: 70px; gap: 10px; }
+      .brand-mark { width: 44px; height: 44px; }
+      .brand-ko { font-size: 15.5px; }
+      .brand-en { font-size: 8.5px; letter-spacing: 0.16em; margin-top: 4px; }
+      .header-cta { padding: 9px 13px; font-size: 12.5px; }
+      .hero { padding: 48px 0 46px; }
+      .hero-mark { width: 88px; height: 88px; }
+      .hero-lead { font-size: 14.5px; }
+      .btn { padding: 14px 20px; font-size: 14.5px; }
+      section { padding: 46px 0; }
+      .sec-note { text-align: left; }
+      .tab { font-size: 13.5px; padding: 16px 8px; }
+      .tab-panel { padding: 22px 18px 24px; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <a href="#" class="brand">
-        <img src="mw-logo.png" alt="엠더블유솔루션 로고" />
-        <div class="brand-text">
-          <span class="brand-name">엠더블유솔루션</span>
-          <span class="brand-sub">MW SOLUTION</span>
-        </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="엠더블유솔루션 홈">
+        <img src="mw-mark.png" class="brand-mark" alt="엠더블유솔루션 로고" />
+        <span class="brand-words">
+          <span class="brand-ko">엠더블유솔루션</span>
+          <span class="brand-en">MW SOLUTION</span>
+        </span>
       </a>
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="주요 메뉴">
         <a href="#prices">매입 단가표</a>
         <a href="#quote">예상 견적</a>
         <a href="#items">매입 품목</a>
         <a href="#process">매입 절차</a>
-        <a href="#stories">현장 후기</a>
+        <a href="#stories">매입 사례</a>
+        <a href="#apply">매입 접수</a>
         <a href="#locations">영업소</a>
       </nav>
-      <a href="tel:010-2691-4296" class="nav-cta">전화 상담</a>
+      <a href="tel:010-2691-4296" class="header-cta">010-2691-4296</a>
     </div>
   </header>
 
-  <main>
+  <main id="top">
+
     <section class="hero">
       <div class="container">
-        <div class="badge">
-          <span class="badge-dot"></span>
-          <span>2026년 12월 16일 기준 단가 · XRF 성분분석 · 당일 정산</span>
-        </div>
-        <h1>
-          폐초경 · 특수금속<br />
-          <span>정확한 선별과 당일 정산</span>
-        </h1>
-        <p>
-          경기권·경상권 당일 출장 및 사무실 내방 매입, 전국 택배 매입까지.
-          소량 1kg부터 공장 불용자재 대량 물량까지 성분 분석과 전자저울 정밀 계근 후 즉시 정산해 드립니다.
-        </p>
-        <div class="hero-actions">
-          <a href="tel:010-2691-4296" class="btn-primary">📞 010-2691-4296 바로 상담</a>
-          <a href="#quote" class="btn-secondary">🧮 내 물량 예상 견적 보기</a>
-        </div>
-        <div class="hero-stats">
-          <div class="stat-card">
-            <div class="stat-label">성분 판별</div>
-            <div class="stat-value">XRF 정밀 분석</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-label">계근 방식</div>
-            <div class="stat-value">현장 참관 · 전자저울</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-label">정산 속도</div>
-            <div class="stat-value">당일 즉시 입금</div>
+        <div class="hero-lockup">
+          <img src="mw-mark.png" class="hero-mark" alt="엠더블유솔루션 MW SOLUTION 로고" />
+          <div class="hero-wordmark">
+            <span class="hero-ko">엠더블유솔루션</span>
+            <span class="hero-en">MW SOLUTION</span>
           </div>
         </div>
 
+        <span class="hero-kicker">폐초경 · 특수금속 전문 매입</span>
+
+        <h1>
+          공장 불용자재부터 소량 공구까지,<br />
+          <span>성분 분석과 참관 계근으로 정확하게</span>
+        </h1>
+
+        <p class="hero-lead">
+          경기·경상권 당일 출장과 사무실 내방 매입, 전국 택배 접수까지.
+          XRF 성분분석과 전자저울 정밀 계근 후 당일 정산해 드립니다.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#apply" class="btn btn-primary">매입 접수 신청</a>
+          <a href="#prices" class="btn btn-ghost">오늘의 매입 단가</a>
+        </div>
+
+        <ul class="trust-row">
+          <li>XRF 성분분석</li>
+          <li>참관 전자저울 계근</li>
+          <li>당일 계좌 정산</li>
+          <li>전국 택배 접수</li>
+        </ul>
+
         <div class="hero-channels">
-          <span class="hero-channels-label">채널 바로가기</span>
-          <a class="channel-btn naver" href="https://blog.naver.com/mwsolution-" target="_blank" rel="noopener noreferrer">
-            <span class="channel-ic">N</span>네이버 블로그
-          </a>
-          <a class="channel-btn daangn" href="https://www.daangn.com/kr/local-profile/%EC%97%A0%EB%8D%94%EB%B8%94%EC%9C%A0%EC%86%94%EB%A3%A8%EC%85%98-1wsfqwty535k/" target="_blank" rel="noopener noreferrer">
-            <span class="channel-ic">당</span>당근 비즈프로필
-          </a>
+          <span>채널 바로가기</span>
+          <a href="https://blog.naver.com/mwsolution-" target="_blank" rel="noopener noreferrer">네이버 블로그</a>
+          <a href="https://www.daangn.com/kr/local-profile/%EC%97%A0%EB%8D%94%EB%B8%94%EC%9C%A0%EC%86%94%EB%A3%A8%EC%85%98-1wsfqwty535k/" target="_blank" rel="noopener noreferrer">당근 비즈프로필</a>
         </div>
       </div>
     </section>
@@ -1039,82 +994,72 @@
       <div class="container">
         <div class="sec-head">
           <div>
-            <div class="sec-kicker">TODAY'S BUYING PRICE</div>
+            <div class="sec-kicker">Today's Buying Price</div>
             <h2 class="sec-title">오늘의 매입 단가표</h2>
+            <p class="sec-sub">1kg 기준 · 2026년 12월 16일</p>
           </div>
-          <div class="sec-note">1kg 기준 · 2026.12.16</div>
+          <a class="sec-link" href="https://blog.naver.com/mwsolution-" target="_blank" rel="noopener noreferrer">주 4회 시황 · 단가 안내 →</a>
         </div>
 
         <div class="price-grid">
           <div class="price-card featured">
-            <div>
-              <div class="price-top">
-                <span class="item-name">초경 엔드밀</span>
-                <span class="item-tag gold">주력 매입</span>
-              </div>
-              <div class="price-val">65,000<small>원 / kg</small></div>
+            <div class="price-top">
+              <span class="item-name">초경 엔드밀</span>
+              <span class="item-tag gold">주력 매입</span>
             </div>
+            <div class="price-val">65,000<small>원 / kg</small></div>
             <div class="item-desc">연마봉 · 초경핀 · 초경드릴 등 순수 초경 절삭공구류</div>
           </div>
 
           <div class="price-card featured">
-            <div>
-              <div class="price-top">
-                <span class="item-name">초경 인서트</span>
-                <span class="item-tag gold">주력 매입</span>
-              </div>
-              <div class="price-val">45,000<small>원 / kg</small></div>
+            <div class="price-top">
+              <span class="item-name">초경 인서트</span>
+              <span class="item-tag gold">주력 매입</span>
             </div>
-            <div class="item-desc">코팅/비코팅 인서트 팁, 밀링·선반용 폐팁 일체</div>
+            <div class="price-val">45,000<small>원 / kg</small></div>
+            <div class="item-desc">코팅·비코팅 인서트 팁, 밀링·선반용 폐팁 일체</div>
           </div>
 
           <div class="price-card">
-            <div>
-              <div class="price-top">
-                <span class="item-name">초경 덩어리류</span>
-                <span class="item-tag">현장 검수</span>
-              </div>
-              <div class="price-val">30,000<small>원 / kg</small></div>
+            <div class="price-top">
+              <span class="item-name">초경 덩어리류</span>
+              <span class="item-tag">현장 검수</span>
             </div>
+            <div class="price-val">30,000<small>원 / kg</small></div>
             <div class="item-desc">초경 블럭 · 금형 소재 · 다이스 등 덩어리 자재</div>
           </div>
 
           <div class="price-card">
-            <div>
-              <div class="price-top">
-                <span class="item-name">PCB 드릴비트 (링비트)</span>
-                <span class="item-tag">링 무게 7% 차감</span>
-              </div>
-              <div class="price-val">30,000<small>원 / kg</small></div>
+            <div class="price-top">
+              <span class="item-name">PCB 드릴비트 (링비트)</span>
+              <span class="item-tag">링 무게 7% 차감</span>
             </div>
+            <div class="price-val">30,000<small>원 / kg</small></div>
             <div class="item-desc">링 부착 상태 그대로 계근 시 링 무게 7% 감량 적용</div>
           </div>
 
           <div class="price-card">
-            <div>
-              <div class="price-top">
-                <span class="item-name">하이스 (HSS)</span>
-                <span class="item-tag">특수금속</span>
-              </div>
-              <div class="price-val">4,000<small>원 / kg</small></div>
+            <div class="price-top">
+              <span class="item-name">하이스 (HSS)</span>
+              <span class="item-tag">특수금속</span>
             </div>
+            <div class="price-val">4,000<small>원 / kg</small></div>
             <div class="item-desc">하이스 드릴 · 탭 · 바이트 등 고속도강 공구류</div>
           </div>
 
           <div class="price-card">
-            <div>
-              <div class="price-top">
-                <span class="item-name">기타 특수금속 · 슬러지</span>
-                <span class="item-tag">XRF 분석 견적</span>
-              </div>
-              <div class="price-val" style="font-size:20px; padding-top:4px;">성분 · 현장 별도 문의</div>
+            <div class="price-top">
+              <span class="item-name">기타 특수금속 · 슬러지</span>
+              <span class="item-tag">XRF 견적</span>
             </div>
+            <div class="price-val ask">성분 · 현장 별도 문의</div>
             <div class="item-desc">텅스텐 · 몰리브덴 · 티타늄 · 니켈합금 · 초경 슬러지</div>
           </div>
         </div>
 
         <div class="notice-box">
-          ※ 안내: 폐초경·특수금속 시세는 매각 시점에 따라 변동 폭이 크며, 접합초경은 매입하지 않습니다. 이물질 혼입 여부에 따라 선별 후 정산됩니다.
+          안내 · 폐초경·특수금속 시세는 매각 시점과 물량에 따라 변동 폭이 크며, 접합초경은 매입하지 않습니다.
+          이물질 혼입 여부에 따라 선별 후 최종 정산됩니다.
         </div>
       </div>
     </section>
@@ -1123,10 +1068,10 @@
       <div class="container">
         <div class="sec-head">
           <div>
-            <div class="sec-kicker">ESTIMATE CALCULATOR</div>
+            <div class="sec-kicker">Estimate Calculator</div>
             <h2 class="sec-title">간편 예상 견적 계산기</h2>
+            <p class="sec-sub">품목과 예상 중량(kg)을 입력해 보세요.</p>
           </div>
-          <div class="sec-note">품목과 예상 중량(kg)을 입력해 보세요</div>
         </div>
 
         <div class="calc-box">
@@ -1162,35 +1107,35 @@
       <div class="container">
         <div class="sec-head">
           <div>
-            <div class="sec-kicker">PURCHASE ITEMS</div>
-            <h2 class="sec-title">주요 매입 품목 안내</h2>
+            <div class="sec-kicker">Purchase Items</div>
+            <h2 class="sec-title">주요 매입 품목</h2>
+            <p class="sec-sub">혼합 보관 물량도 현장에서 품목별로 분리 검수해 드립니다.</p>
           </div>
-          <div class="sec-note">혼합 보관 물량도 현장에서 깔끔하게 분리 검수해 드립니다</div>
         </div>
 
         <div class="cat-grid">
           <div class="cat-card">
             <div class="cat-title">폐초경 (Tungsten Carbide)</div>
             <ul class="cat-list">
-              <li><strong>절삭공구류</strong>: 엔드밀, 인서트 팁, 드릴, 연마봉, 초경핀</li>
-              <li><strong>금형·부품</strong>: 초경 덩어리, 블럭, 다이스, 롤, 링비트</li>
-              <li><strong>기타</strong>: 공구제작사 불용자재, 초경 슬러지(습식·건식)</li>
+              <li><strong>절삭공구류</strong> : 엔드밀, 인서트 팁, 드릴, 연마봉, 초경핀</li>
+              <li><strong>금형·부품</strong> : 초경 덩어리, 블럭, 다이스, 롤, 링비트</li>
+              <li><strong>기타</strong> : 공구제작사 불용자재, 초경 슬러지(습식·건식)</li>
             </ul>
           </div>
           <div class="cat-card">
             <div class="cat-title">폐하이스 (HSS)</div>
             <ul class="cat-list">
-              <li><strong>고속도강 공구</strong>: 하이스 드릴, 탭, 바이트, 엔드밀</li>
-              <li><strong>가공 공구</strong>: 호브, 브로치, 메탈 소, 펀치류</li>
-              <li><strong>유의사항</strong>: 초경과 혼합 시 별도 분리 후 단가 적용</li>
+              <li><strong>고속도강 공구</strong> : 하이스 드릴, 탭, 바이트, 엔드밀</li>
+              <li><strong>가공 공구</strong> : 호브, 브로치, 메탈 소, 펀치류</li>
+              <li><strong>유의사항</strong> : 초경과 혼합 시 분리 선별 후 단가 적용</li>
             </ul>
           </div>
           <div class="cat-card">
             <div class="cat-title">특수금속 · 합금 스크랩</div>
             <ul class="cat-list">
-              <li><strong>고융점 금속</strong>: 텅스텐(W), 몰리브덴(Mo), 탄탈륨</li>
-              <li><strong>내열·니켈합금</strong>: 인코넬, 모넬, 하스텔로이, 니켈</li>
-              <li><strong>경량·기타</strong>: 티타늄(Ti) 및 각종 산업용 특수합금</li>
+              <li><strong>고융점 금속</strong> : 텅스텐(W), 몰리브덴(Mo), 탄탈륨</li>
+              <li><strong>내열·니켈합금</strong> : 인코넬, 모넬, 하스텔로이, 니켈</li>
+              <li><strong>경량·기타</strong> : 티타늄(Ti) 및 각종 산업용 특수합금</li>
             </ul>
           </div>
         </div>
@@ -1201,37 +1146,37 @@
       <div class="container">
         <div class="sec-head">
           <div>
-            <div class="sec-kicker">PROCESS</div>
+            <div class="sec-kicker">Process</div>
             <h2 class="sec-title">투명한 5단계 매입 절차</h2>
+            <p class="sec-sub">출장 · 사무실 내방 · 택배 모두 동일한 기준으로 진행합니다.</p>
           </div>
-          <div class="sec-note">출장 · 사무실 내방 · 택배 모두 동일 기준</div>
         </div>
 
         <div class="steps">
           <div class="step">
-            <div class="step-num">01. 상담 · 견적</div>
-            <div class="step-title">사진 · 수량 문의</div>
-            <div class="step-desc">품목 사진과 대략적인 중량을 보내주시면 당일 기준 단가를 바로 안내해 드립니다.</div>
+            <div class="step-num">STEP 01</div>
+            <div class="step-title">상담 · 견적</div>
+            <div class="step-desc">품목 사진과 대략적인 중량을 보내주시면 당일 기준 단가를 안내해 드립니다.</div>
           </div>
           <div class="step">
-            <div class="step-num">02. 방문 · 내방</div>
-            <div class="step-title">출장·내방·택배</div>
-            <div class="step-desc">경기권·경상권 당일 출장은 물론, 사무실 직접 내방 및 전국 택배 매입도 가능합니다.</div>
+            <div class="step-num">STEP 02</div>
+            <div class="step-title">출장 · 내방 · 택배</div>
+            <div class="step-desc">경기·경상권 당일 출장, 사무실 내방, 전국 택배 접수 중 편한 방법으로 진행합니다.</div>
           </div>
           <div class="step">
-            <div class="step-num">03. 성분 판별</div>
+            <div class="step-num">STEP 03</div>
             <div class="step-title">선별 · XRF 분석</div>
-            <div class="step-desc">특수금속이나 불명확한 합금은 XRF 성분분석기로 정확한 합금 성분을 판별합니다.</div>
+            <div class="step-desc">특수금속이나 불명확한 합금은 XRF 성분분석기로 합금 성분을 판별합니다.</div>
           </div>
           <div class="step">
-            <div class="step-num">04. 중량 계측</div>
-            <div class="step-title">전자저울 참관</div>
-            <div class="step-desc">고객님께서 직접 보시는 앞에서 전자저울로 정밀 계근하여 투명하게 확인합니다.</div>
+            <div class="step-num">STEP 04</div>
+            <div class="step-title">전자저울 계근</div>
+            <div class="step-desc">고객님 앞에서 전자저울로 정밀 계근하여 중량을 투명하게 확인합니다.</div>
           </div>
           <div class="step">
-            <div class="step-num">05. 즉시 정산</div>
-            <div class="step-title">당일 계좌 입금</div>
-            <div class="step-desc">계근 확인이 끝나면 안내드린 단가 그대로 현장에서 즉시 계좌 정산해 드립니다.</div>
+            <div class="step-num">STEP 05</div>
+            <div class="step-title">당일 정산</div>
+            <div class="step-desc">계근 확인이 끝나면 안내드린 단가 그대로 당일 계좌로 정산해 드립니다.</div>
           </div>
         </div>
       </div>
@@ -1241,27 +1186,259 @@
       <div class="container">
         <div class="sec-head">
           <div>
-            <div class="sec-kicker">FIELD STORIES</div>
+            <div class="sec-kicker">Field Stories</div>
             <h2 class="sec-title">최근 현장 · 내방 매입 사례</h2>
+            <p class="sec-sub">실제 매입 내역을 블로그 후기로 확인하실 수 있습니다.</p>
           </div>
-          <div class="sec-note">실제 매입 내역을 투명하게 공개합니다</div>
+          <a class="sec-link" href="https://blog.naver.com/PostList.naver?blogId=mwsolution-&amp;categoryNo=9&amp;from=postList&amp;parentCategoryNo=9" target="_blank" rel="noopener noreferrer">현장 후기 전체 보기 →</a>
         </div>
 
         <div class="story-grid">
-          <div class="story-card">
-            <div class="story-meta"><span>사무실 내방 매입</span><span>60.20kg</span></div>
+          <a class="story-card" href="https://blog.naver.com/mwsolution-/224519492346" target="_blank" rel="noopener noreferrer">
+            <div class="story-meta"><span>인천 남동구 · 방문 매입</span><span class="kg">65.30kg</span></div>
+            <div class="story-title">초경 엔드밀 65.3kg 매입</div>
+            <div class="story-desc">정기 거래처에서 시세 하락을 확인하고 일정을 이틀 앞당겨 요청, 하락 전 단가를 그대로 유지해 정산했습니다.</div>
+            <div class="story-link"><span>후기 자세히 보기</span><span class="arrow">→</span></div>
+          </a>
+
+          <a class="story-card" href="https://blog.naver.com/mwsolution-/224517288226" target="_blank" rel="noopener noreferrer">
+            <div class="story-meta"><span>사무실 내방 매입</span><span class="kg">60.20kg</span></div>
             <div class="story-title">공구제작사 불용자재 내방 매입</div>
-            <div class="story-desc">여러 업체 비교 후 선별·계근 과정을 직접 보길 원하셔서 사무실로 내방, 두 마대(34.94kg+25.26kg) 참관 계근 후 당일 정산 완료.</div>
-          </div>
-          <div class="story-card">
-            <div class="story-meta"><span>경기 화성 봉담 · 정기</span><span>49.04kg</span></div>
+            <div class="story-desc">선별·계근 과정을 직접 보길 원하셔서 사무실로 내방, 두 마대(34.94kg + 25.26kg) 참관 계근 후 당일 정산했습니다.</div>
+            <div class="story-link"><span>후기 자세히 보기</span><span class="arrow">→</span></div>
+          </a>
+
+          <a class="story-card" href="https://blog.naver.com/mwsolution-/224500718330" target="_blank" rel="noopener noreferrer">
+            <div class="story-meta"><span>경기 화성 봉담 · 정기 수거</span><span class="kg">49.04kg</span></div>
             <div class="story-title">가공업체 초경 연마봉 정기 수거</div>
-            <div class="story-desc">2주 주기로 물량이 모일 때마다 방문 수거하는 정기 거래처. 시세 변동 전 빠른 회전 정산으로 깔끔하게 매입 완료.</div>
-          </div>
-          <div class="story-card">
-            <div class="story-meta"><span>시흥 시화공단 · 당일</span><span>32.84kg</span></div>
+            <div class="story-desc">2주 주기로 물량이 모일 때마다 방문 수거하는 정기 거래처. 시세 변동 전 빠른 회전으로 정산했습니다.</div>
+            <div class="story-link"><span>후기 자세히 보기</span><span class="arrow">→</span></div>
+          </a>
+
+          <a class="story-card" href="https://blog.naver.com/mwsolution-/224499391369" target="_blank" rel="noopener noreferrer">
+            <div class="story-meta"><span>시흥 시화공단 · 당일 방문</span><span class="kg">32.84kg</span></div>
             <div class="story-title">시화공단 가공업체 초경핀 매입</div>
-            <div class="story-desc">안산 영업소에서 당일 즉시 방문하여 마대 상태 이물질 검수 후 전자저울 정밀 계근·즉시 정산 마무리.</div>
+            <div class="story-desc">안산 영업소에서 당일 방문해 마대 상태 이물질을 검수하고, 전자저울 정밀 계근 후 즉시 정산했습니다.</div>
+            <div class="story-link"><span>후기 자세히 보기</span><span class="arrow">→</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="apply">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker">Apply</div>
+            <h2 class="sec-title">매입 접수 신청</h2>
+            <p class="sec-sub">택배로 보내시거나 직접 방문하실 때, 아래 신청서를 작성해 문자로 보내주세요.</p>
+          </div>
+          <div class="sec-note">접수 후 담당자가 확인하여 연락드립니다.</div>
+        </div>
+
+        <div class="apply-card">
+          <div class="tabs" role="tablist" aria-label="접수 신청서 종류">
+            <button type="button" class="tab active" id="tab-parcel" role="tab" aria-selected="true" aria-controls="panel-parcel" data-tab="parcel">택배 접수 신청서</button>
+            <button type="button" class="tab" id="tab-visit" role="tab" aria-selected="false" aria-controls="panel-visit" data-tab="visit">내방 신청서</button>
+          </div>
+
+          <!-- 택배 접수 신청서 -->
+          <form class="tab-panel active" id="panel-parcel" role="tabpanel" aria-labelledby="tab-parcel" novalidate>
+            <div class="form-lead">
+              <strong>택배 접수 신청서</strong>
+              <span>도착 후 계근·선별하여 정산해 드립니다</span>
+            </div>
+
+            <span class="field-label">보낼 지점<span class="req">*</span></span>
+            <div class="branch-grid">
+              <div class="branch-card">
+                <label class="branch-main">
+                  <input type="radio" name="parcel-branch" value="경기 본점" data-addr="경기도 안산시 상록구 장상동 3-65" checked />
+                  <span>
+                    <span class="branch-name">경기 본점</span>
+                    <span class="branch-addr">경기도 안산시 상록구 장상동 3-65</span>
+                  </span>
+                </label>
+                <button type="button" class="copy-addr" data-copy="경기도 안산시 상록구 장상동 3-65">주소 복사</button>
+              </div>
+              <div class="branch-card">
+                <label class="branch-main">
+                  <input type="radio" name="parcel-branch" value="영남 영업소" data-addr="경상북도 성주군 선남면 나선로 1002-31" />
+                  <span>
+                    <span class="branch-name">영남 영업소</span>
+                    <span class="branch-addr">경상북도 성주군 선남면 나선로 1002-31</span>
+                  </span>
+                </label>
+                <button type="button" class="copy-addr" data-copy="경상북도 성주군 선남면 나선로 1002-31">주소 복사</button>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label class="field-label" for="parcel-name">성함 또는 업체명<span class="req">*</span></label>
+                <input class="input" type="text" id="parcel-name" name="name" autocomplete="name" placeholder="예) 홍길동 / ○○정밀" />
+                <div class="field-msg" id="parcel-name-msg">성함 또는 업체명을 입력해 주세요.</div>
+              </div>
+              <div class="field">
+                <label class="field-label" for="parcel-phone">연락처<span class="req">*</span></label>
+                <input class="input" type="tel" id="parcel-phone" name="phone" inputmode="tel" autocomplete="tel" placeholder="예) 010-0000-0000" />
+                <div class="field-msg" id="parcel-phone-msg">연락처를 입력해 주세요.</div>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label class="field-label" for="parcel-item">품목</label>
+                <select class="select" id="parcel-item" name="item">
+                  <option value="초경 엔드밀">초경 엔드밀</option>
+                  <option value="초경 인서트">초경 인서트</option>
+                  <option value="초경 덩어리류">초경 덩어리류</option>
+                  <option value="PCB 드릴비트(링비트)">PCB 드릴비트(링비트)</option>
+                  <option value="하이스(HSS)">하이스(HSS)</option>
+                  <option value="기타·특수금속">기타·특수금속</option>
+                  <option value="혼합(여러 품목)">혼합(여러 품목)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label class="field-label" for="parcel-weight">예상 중량 (kg)</label>
+                <input class="input" type="number" id="parcel-weight" name="weight" min="0" step="0.1" inputmode="decimal" placeholder="예) 25" />
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label class="field-label" for="parcel-date">발송 예정일<span class="opt">(선택)</span></label>
+                <input class="input" type="date" id="parcel-date" name="date" />
+              </div>
+              <div class="field">
+                <label class="field-label" for="parcel-invoice">송장번호<span class="opt">(선택)</span></label>
+                <input class="input" type="text" id="parcel-invoice" name="invoice" placeholder="예) 1234-5678-9012" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="field-label" for="parcel-memo">메모<span class="opt">(선택)</span></label>
+              <textarea class="textarea" id="parcel-memo" name="memo" placeholder="품목 상태, 혼합 여부, 희망 정산 방법 등 편하게 적어주세요."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn-send" data-send="parcel">문자(010-2691-4296)로 택배 접수 보내기</button>
+              <button type="button" class="btn-copy" data-copy-form="parcel">신청 내용 복사하기</button>
+            </div>
+            <div class="form-status" id="parcel-status">필수 항목(성함·연락처)을 확인해 주세요.</div>
+            <div class="send-hint" id="parcel-hint">
+              문자 앱이 열리지 않을 경우 아래 <strong>신청 내용 복사</strong> 버튼을 이용해 주세요.
+              복사한 내용을 010-2691-4296으로 문자 전송하시면 동일하게 접수됩니다.
+            </div>
+          </form>
+
+          <!-- 내방 신청서 -->
+          <form class="tab-panel" id="panel-visit" role="tabpanel" aria-labelledby="tab-visit" novalidate>
+            <div class="form-lead">
+              <strong>내방 신청서</strong>
+              <span>방문 전 미리 접수하시면 대기 없이 진행됩니다</span>
+            </div>
+
+            <span class="field-label">방문 지점<span class="req">*</span></span>
+            <div class="branch-grid">
+              <div class="branch-card">
+                <label class="branch-main">
+                  <input type="radio" name="visit-branch" value="경기 본점" data-addr="경기도 안산시 상록구 장상동 3-65" checked />
+                  <span>
+                    <span class="branch-name">경기 본점 (안산 장상동)</span>
+                    <span class="branch-addr">경기도 안산시 상록구 장상동 3-65</span>
+                  </span>
+                </label>
+                <button type="button" class="copy-addr" data-copy="경기도 안산시 상록구 장상동 3-65">주소 복사</button>
+              </div>
+              <div class="branch-card">
+                <label class="branch-main">
+                  <input type="radio" name="visit-branch" value="영남 영업소" data-addr="경상북도 성주군 선남면 나선로 1002-31" />
+                  <span>
+                    <span class="branch-name">영남 영업소 (성주)</span>
+                    <span class="branch-addr">경상북도 성주군 선남면 나선로 1002-31</span>
+                  </span>
+                </label>
+                <button type="button" class="copy-addr" data-copy="경상북도 성주군 선남면 나선로 1002-31">주소 복사</button>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label class="field-label" for="visit-name">성함 또는 업체명<span class="req">*</span></label>
+                <input class="input" type="text" id="visit-name" name="name" autocomplete="name" placeholder="예) 홍길동 / ○○정밀" />
+                <div class="field-msg" id="visit-name-msg">성함 또는 업체명을 입력해 주세요.</div>
+              </div>
+              <div class="field">
+                <label class="field-label" for="visit-phone">연락처<span class="req">*</span></label>
+                <input class="input" type="tel" id="visit-phone" name="phone" inputmode="tel" autocomplete="tel" placeholder="예) 010-0000-0000" />
+                <div class="field-msg" id="visit-phone-msg">연락처를 입력해 주세요.</div>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label class="field-label" for="visit-date">방문 희망 날짜</label>
+                <input class="input" type="date" id="visit-date" name="date" />
+              </div>
+              <div class="field">
+                <label class="field-label" for="visit-time">방문 희망 시간대</label>
+                <select class="select" id="visit-time" name="time">
+                  <option value="오전 09:00 ~ 12:00">오전 09:00 ~ 12:00</option>
+                  <option value="오후 13:00 ~ 15:00">오후 13:00 ~ 15:00</option>
+                  <option value="오후 15:00 ~ 18:00">오후 15:00 ~ 18:00</option>
+                  <option value="시간 협의">시간 협의</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label class="field-label" for="visit-item">품목</label>
+                <select class="select" id="visit-item" name="item">
+                  <option value="초경 엔드밀">초경 엔드밀</option>
+                  <option value="초경 인서트">초경 인서트</option>
+                  <option value="초경 덩어리류">초경 덩어리류</option>
+                  <option value="PCB 드릴비트(링비트)">PCB 드릴비트(링비트)</option>
+                  <option value="하이스(HSS)">하이스(HSS)</option>
+                  <option value="기타·특수금속">기타·특수금속</option>
+                  <option value="혼합(여러 품목)">혼합(여러 품목)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label class="field-label" for="visit-weight">예상 중량 (kg)</label>
+                <input class="input" type="number" id="visit-weight" name="weight" min="0" step="0.1" inputmode="decimal" placeholder="예) 25" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="field-label" for="visit-memo">메모<span class="opt">(선택)</span></label>
+              <textarea class="textarea" id="visit-memo" name="memo" placeholder="차량 적재 여부, 품목 상태, 동행 인원 등 편하게 적어주세요."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn-send" data-send="visit">문자(010-2691-4296)로 내방 신청하기</button>
+              <button type="button" class="btn-copy" data-copy-form="visit">신청 내용 복사하기</button>
+            </div>
+            <div class="form-status" id="visit-status">필수 항목(성함·연락처)을 확인해 주세요.</div>
+            <div class="send-hint" id="visit-hint">
+              문자 앱이 열리지 않을 경우 아래 <strong>신청 내용 복사</strong> 버튼을 이용해 주세요.
+              복사한 내용을 010-2691-4296으로 문자 전송하시면 동일하게 접수됩니다.
+            </div>
+          </form>
+        </div>
+
+        <div class="apply-help">
+          <div class="help-card">
+            <strong>택배로 보내실 때</strong>
+            보내실 지점 주소로 물량을 발송해 주시면, 도착 후 담당자가 품목 선별과 전자저울 계근을 거쳐 안내드린 단가로 정산합니다.
+            송장번호를 함께 알려주시면 입고 확인이 빠릅니다.
+          </div>
+          <div class="help-card">
+            <strong>직접 방문하실 때</strong>
+            방문 희망 날짜와 시간대를 남겨주시면 대기 없이 바로 진행해 드립니다.
+            경기 본점 <a href="tel:010-2691-4296" style="color:var(--gold-light); font-weight:700;">010-2691-4296</a> ·
+            영남 영업소 <a href="tel:010-2858-0515" style="color:var(--gold-light); font-weight:700;">010-2858-0515</a>
           </div>
         </div>
       </div>
@@ -1271,18 +1448,18 @@
       <div class="container">
         <div class="sec-head">
           <div>
-            <div class="sec-kicker">LOCATIONS</div>
+            <div class="sec-kicker">Locations</div>
             <h2 class="sec-title">영업소 및 출장 권역</h2>
+            <p class="sec-sub">방문 전 미리 연락 주시면 대기 없이 바로 진행해 드립니다.</p>
           </div>
-          <div class="sec-note">내방 전 미리 연락 주시면 대기 없이 바로 진행해 드립니다</div>
         </div>
 
         <div class="loc-grid">
           <div class="loc-card">
-            <span class="loc-badge">수도권 · 경기 영업소</span>
+            <span class="loc-badge">수도권 · 경기 본점</span>
             <div class="loc-name">엠더블유솔루션 경기 본점</div>
-            <div class="loc-addr">경기도 안산시 상록구 장상동 3-65<br />안산 · 시흥(시화·반월공단) · 화성 · 수원 · 평택 · 수도권 당일 출장</div>
-            <a href="tel:010-2691-4296" class="loc-tel">📞 010-2691-4296</a>
+            <div class="loc-addr">경기도 안산시 상록구 장상동 3-65<br />안산 · 시흥(시화·반월공단) · 화성 · 수원 · 평택 · 인천 · 수도권 당일 출장</div>
+            <a href="tel:010-2691-4296" class="loc-tel">010-2691-4296</a>
             <div class="loc-links">
               <a class="map-btn" href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%82%B0%EC%8B%9C%20%EC%83%81%EB%A1%9D%EA%B5%AC%20%EC%9E%A5%EC%83%81%EB%8F%99%203-65" target="_blank" rel="noopener noreferrer"><span class="map-ic naver">N</span>네이버지도</a>
               <a class="map-btn" href="https://map.kakao.com/?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%82%B0%EC%8B%9C%20%EC%83%81%EB%A1%9D%EA%B5%AC%20%EC%9E%A5%EC%83%81%EB%8F%99%203-65" target="_blank" rel="noopener noreferrer"><span class="map-ic kakao">K</span>카카오맵</a>
@@ -1293,7 +1470,7 @@
             <span class="loc-badge">대구 · 경북 · 영남 영업소</span>
             <div class="loc-name">엠더블유솔루션 영남 영업소</div>
             <div class="loc-addr">경상북도 성주군 선남면 나선로 1002-31<br />성주 · 대구 · 구미 · 칠곡 · 영천 · 경상권 당일 출장</div>
-            <a href="tel:010-2858-0515" class="loc-tel">📞 010-2858-0515</a>
+            <a href="tel:010-2858-0515" class="loc-tel">010-2858-0515</a>
             <div class="loc-links">
               <a class="map-btn" href="https://map.naver.com/p/search/%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EC%84%B1%EC%A3%BC%EA%B5%B0%20%EC%84%A0%EB%82%A8%EB%A9%B4%20%EB%82%98%EC%84%A0%EB%A1%9C%201002-31" target="_blank" rel="noopener noreferrer"><span class="map-ic naver">N</span>네이버지도</a>
               <a class="map-btn" href="https://map.kakao.com/?q=%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EC%84%B1%EC%A3%BC%EA%B5%B0%20%EC%84%A0%EB%82%A8%EB%A9%B4%20%EB%82%98%EC%84%A0%EB%A1%9C%201002-31" target="_blank" rel="noopener noreferrer"><span class="map-ic kakao">K</span>카카오맵</a>
@@ -1306,7 +1483,7 @@
             <span class="channel-ic">N</span>
             <span class="channel-text">
               <span class="channel-name">네이버 블로그</span>
-              <span class="channel-desc">시황·단가표·현장 매입 후기</span>
+              <span class="channel-desc">시황 · 단가표 · 현장 매입 후기</span>
             </span>
             <span class="channel-go">바로가기 →</span>
           </a>
@@ -1314,7 +1491,7 @@
             <span class="channel-ic">당</span>
             <span class="channel-text">
               <span class="channel-name">당근 비즈프로필</span>
-              <span class="channel-desc">실시간 문의·거래 후기</span>
+              <span class="channel-desc">실시간 문의 · 거래 후기</span>
             </span>
             <span class="channel-go">바로가기 →</span>
           </a>
@@ -1337,7 +1514,15 @@
               <span>소량(1~5kg)도 매입하나요?</span>
               <span class="faq-icon">+</span>
             </button>
-            <div class="faq-a">네, 소량 1kg부터 공장 대량 물량까지 모두 동일한 기준 단가로 매입합니다. 소량은 택배 매입이나 사무실 내방, 인근 권역 출장 일정을 맞춰 진행해 드립니다.</div>
+            <div class="faq-a">네, 소량 1kg부터 공장 대량 물량까지 모두 동일한 기준 단가로 매입합니다. 소량은 택배 접수나 사무실 내방, 인근 권역 출장 일정을 맞춰 진행해 드립니다.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q">
+              <span>택배로 보내려면 어떻게 접수하나요?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">위 매입 접수 신청의 ‘택배 접수 신청서’를 작성해 문자로 보내주시면 됩니다. 안내드린 지점 주소로 물량을 발송해 주시면 도착 후 선별·계근하고, 송장번호와 입금 계좌를 문자로 안내드립니다.</div>
           </div>
 
           <div class="faq-item">
@@ -1345,7 +1530,7 @@
               <span>사무실로 직접 가져가서 계근 과정을 볼 수 있나요?</span>
               <span class="faq-icon">+</span>
             </button>
-            <div class="faq-a">가능합니다. 내방 매입 시 고객님이 직접 지켜보시는 앞에서 품목 선별과 전자저울 계근을 진행하며 확인 후 바로 당일 정산해 드립니다.</div>
+            <div class="faq-a">가능합니다. 내방 신청서로 방문 일정을 남겨주시면, 고객님이 지켜보시는 앞에서 품목 선별과 전자저울 계근을 진행하고 확인 후 당일 정산해 드립니다.</div>
           </div>
 
           <div class="faq-item">
@@ -1353,7 +1538,7 @@
               <span>접합초경이나 품목이 섞여 있는 경우도 매입되나요?</span>
               <span class="faq-icon">+</span>
             </button>
-            <div class="faq-a">접합초경은 매입하지 않으며, 여러 품목이 섞여 있는 경우 현장에서 품목별로 깔끔하게 분리 선별한 뒤 각각의 단가로 정확히 계산해 드립니다.</div>
+            <div class="faq-a">접합초경은 매입하지 않으며, 여러 품목이 섞여 있는 경우 현장에서 품목별로 분리 선별한 뒤 각각의 단가로 계산해 드립니다.</div>
           </div>
         </div>
       </div>
@@ -1363,41 +1548,39 @@
   <footer>
     <div class="container">
       엠더블유솔루션 (MW SOLUTION) · 폐초경 · 특수금속 전문 매입<br />
-      경기 영업소: 경기도 안산시 상록구 장상동 3-65 (010-2691-4296) · 영남 영업소: 경북 성주군 선남면 나선로 1002-31 (010-2858-0515)
+      경기 본점: 경기도 안산시 상록구 장상동 3-65 (010-2691-4296) · 영남 영업소: 경상북도 성주군 선남면 나선로 1002-31 (010-2858-0515)
       <div class="foot-links">
         <a href="https://blog.naver.com/mwsolution-" target="_blank" rel="noopener noreferrer">네이버 블로그</a>
         <a href="https://www.daangn.com/kr/local-profile/%EC%97%A0%EB%8D%94%EB%B8%94%EC%9C%A0%EC%86%94%EB%A3%A8%EC%85%98-1wsfqwty535k/" target="_blank" rel="noopener noreferrer">당근 비즈프로필</a>
         <a href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%82%B0%EC%8B%9C%20%EC%83%81%EB%A1%9D%EA%B5%AC%20%EC%9E%A5%EC%83%81%EB%8F%99%203-65" target="_blank" rel="noopener noreferrer">경기 본점 지도</a>
         <a href="https://map.naver.com/p/search/%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EC%84%B1%EC%A3%BC%EA%B5%B0%20%EC%84%A0%EB%82%A8%EB%A9%B4%20%EB%82%98%EC%84%A0%EB%A1%9C%201002-31" target="_blank" rel="noopener noreferrer">영남 영업소 지도</a>
+        <a href="#apply">매입 접수 신청</a>
       </div>
     </div>
   </footer>
 
   <div class="bottom-bar">
     <div class="bottom-inner">
-      <a href="tel:010-2691-4296" class="bar-call">📞 전화 상담 (경기)</a>
-      <a href="#quote" class="bar-quote">🧮 예상 견적 계산</a>
+      <a href="tel:010-2691-4296" class="bar-call">전화 상담</a>
+      <a href="#apply" class="bar-apply">매입 접수 신청</a>
     </div>
   </div>
 
   <script>
     (function () {
-      const chips = document.querySelectorAll('#itemChips .chip');
-      const weightInput = document.getElementById('weightInput');
-      const calcLabel = document.getElementById('calcLabel');
-      const calcAmount = document.getElementById('calcAmount');
-      const calcSub = document.getElementById('calcSub');
+      /* ---------- 견적 계산기 ---------- */
+      var chips = document.querySelectorAll('#itemChips .chip');
+      var weightInput = document.getElementById('weightInput');
+      var calcLabel = document.getElementById('calcLabel');
+      var calcAmount = document.getElementById('calcAmount');
+      var calcSub = document.getElementById('calcSub');
 
-      let selected = {
-        name: '초경 엔드밀',
-        price: 65000,
-        deduct: 0
-      };
+      var selected = { name: '초경 엔드밀', price: 65000, deduct: 0 };
 
       function updateCalc() {
-        const w = Math.max(0, parseFloat(weightInput.value) || 0);
-        const netWeight = w * (1 - selected.deduct);
-        const total = Math.round(netWeight * selected.price);
+        var w = Math.max(0, parseFloat(weightInput.value) || 0);
+        var netWeight = w * (1 - selected.deduct);
+        var total = Math.round(netWeight * selected.price);
 
         calcLabel.textContent = selected.name + ' · ' + w.toLocaleString('ko-KR') + 'kg 기준 예상 금액';
         calcAmount.textContent = total.toLocaleString('ko-KR') + '원';
@@ -1409,9 +1592,9 @@
         }
       }
 
-      chips.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          chips.forEach((c) => c.classList.remove('active'));
+      chips.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          chips.forEach(function (c) { c.classList.remove('active'); });
           btn.classList.add('active');
           selected = {
             name: btn.dataset.name,
@@ -1422,12 +1605,211 @@
         });
       });
 
-      weightInput.addEventListener('input', updateCalc);
-      updateCalc();
+      if (weightInput) {
+        weightInput.addEventListener('input', updateCalc);
+        updateCalc();
+      }
 
-      document.querySelectorAll('.faq-q').forEach((q) => {
-        q.addEventListener('click', () => {
+      /* ---------- FAQ ---------- */
+      document.querySelectorAll('.faq-q').forEach(function (q) {
+        q.addEventListener('click', function () {
           q.parentElement.classList.toggle('open');
+        });
+      });
+
+      /* ---------- 접수 신청서 탭 ---------- */
+      var tabs = document.querySelectorAll('.tab');
+      var panels = {
+        parcel: document.getElementById('panel-parcel'),
+        visit: document.getElementById('panel-visit')
+      };
+
+      function selectTab(name) {
+        tabs.forEach(function (t) {
+          var on = t.dataset.tab === name;
+          t.classList.toggle('active', on);
+          t.setAttribute('aria-selected', on ? 'true' : 'false');
+        });
+        Object.keys(panels).forEach(function (k) {
+          panels[k].classList.toggle('active', k === name);
+        });
+      }
+
+      tabs.forEach(function (t) {
+        t.addEventListener('click', function () { selectTab(t.dataset.tab); });
+      });
+
+      /* ---------- 클립보드 ---------- */
+      function copyText(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+          return navigator.clipboard.writeText(text).then(function () { return true; }).catch(function () {
+            return legacyCopy(text);
+          });
+        }
+        return Promise.resolve(legacyCopy(text));
+      }
+
+      function legacyCopy(text) {
+        try {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.top = '-1000px';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          ta.setSelectionRange(0, ta.value.length);
+          var ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+          return ok;
+        } catch (e) {
+          return false;
+        }
+      }
+
+      function flashButton(btn, message) {
+        if (!btn.dataset.label) btn.dataset.label = btn.textContent;
+        btn.textContent = message;
+        clearTimeout(btn._t);
+        btn._t = setTimeout(function () {
+          btn.textContent = btn.dataset.label;
+        }, 1800);
+      }
+
+      document.querySelectorAll('.copy-addr').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          copyText(btn.dataset.copy).then(function (ok) {
+            flashButton(btn, ok ? '복사 완료' : '복사 실패');
+          });
+        });
+      });
+
+      /* ---------- 신청서 본문 생성 ---------- */
+      var PHONE = '01026914296';
+
+      function val(form, id) {
+        var el = document.getElementById(id);
+        if (!el) return '';
+        return (el.value || '').trim();
+      }
+
+      function checkedBranch(form, name) {
+        var el = form.querySelector('input[name="' + name + '"]:checked');
+        if (!el) return { name: '', addr: '' };
+        return { name: el.value, addr: el.dataset.addr || '' };
+      }
+
+      function buildMessage(kind) {
+        var form = document.getElementById('panel-' + kind);
+        var branch = checkedBranch(form, kind + '-branch');
+        var name = val(form, kind + '-name');
+        var phone = val(form, kind + '-phone');
+        var item = val(form, kind + '-item');
+        var weight = val(form, kind + '-weight');
+        var memo = val(form, kind + '-memo');
+        var lines = [];
+
+        if (kind === 'parcel') {
+          lines.push('[엠더블유솔루션 택배 접수 신청]');
+          lines.push('· 보낼 지점 : ' + branch.name);
+          lines.push('· 주소 : ' + branch.addr);
+          lines.push('· 성함/업체명 : ' + name);
+          lines.push('· 연락처 : ' + phone);
+          lines.push('· 품목 : ' + item);
+          if (weight) lines.push('· 예상 중량 : ' + weight + 'kg');
+          var date = val(form, 'parcel-date');
+          if (date) lines.push('· 발송 예정일 : ' + date);
+          var invoice = val(form, 'parcel-invoice');
+          if (invoice) lines.push('· 송장번호 : ' + invoice);
+          if (memo) lines.push('· 메모 : ' + memo);
+        } else {
+          lines.push('[엠더블유솔루션 내방 신청]');
+          lines.push('· 방문 지점 : ' + branch.name);
+          lines.push('· 주소 : ' + branch.addr);
+          lines.push('· 성함/업체명 : ' + name);
+          lines.push('· 연락처 : ' + phone);
+          var vDate = val(form, 'visit-date');
+          if (vDate) lines.push('· 방문 희망일 : ' + vDate);
+          var vTime = val(form, 'visit-time');
+          if (vTime) lines.push('· 방문 희망 시간대 : ' + vTime);
+          lines.push('· 품목 : ' + item);
+          if (weight) lines.push('· 예상 중량 : ' + weight + 'kg');
+          if (memo) lines.push('· 메모 : ' + memo);
+        }
+
+        lines.push('');
+        lines.push('※ 위 내용으로 접수를 요청드립니다.');
+        return lines.join('\n');
+      }
+
+      /* ---------- 필수 항목 검사 ---------- */
+      function validate(kind) {
+        var ok = true;
+        var firstInvalid = null;
+
+        ['name', 'phone'].forEach(function (key) {
+          var input = document.getElementById(kind + '-' + key);
+          var msg = document.getElementById(kind + '-' + key + '-msg');
+          var filled = (input.value || '').trim().length > 0;
+          input.classList.toggle('invalid', !filled);
+          if (msg) msg.classList.toggle('show', !filled);
+          if (!filled) {
+            ok = false;
+            if (!firstInvalid) firstInvalid = input;
+          }
+        });
+
+        if (firstInvalid) firstInvalid.focus();
+
+        var status = document.getElementById(kind + '-status');
+        if (status) status.classList.toggle('show', !ok);
+        return ok;
+      }
+
+      ['name', 'phone'].forEach(function (key) {
+        ['parcel', 'visit'].forEach(function (kind) {
+          var input = document.getElementById(kind + '-' + key);
+          if (!input) return;
+          input.addEventListener('input', function () {
+            if ((input.value || '').trim().length > 0) {
+              input.classList.remove('invalid');
+              var msg = document.getElementById(kind + '-' + key + '-msg');
+              if (msg) msg.classList.remove('show');
+            }
+          });
+        });
+      });
+
+      /* ---------- 문자 전송 ---------- */
+      function sendSms(kind) {
+        var hint = document.getElementById(kind + '-hint');
+        if (!validate(kind)) {
+          if (hint) hint.classList.remove('show');
+          return;
+        }
+
+        var body = encodeURIComponent(buildMessage(kind));
+        var isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+        var link = 'sms:' + PHONE + (isIOS ? '&body=' : '?body=') + body;
+
+        if (hint) hint.classList.add('show');
+        window.location.href = link;
+      }
+
+      document.querySelectorAll('.btn-send').forEach(function (btn) {
+        btn.addEventListener('click', function () { sendSms(btn.dataset.send); });
+      });
+
+      document.querySelectorAll('.btn-copy[data-copy-form]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var kind = btn.dataset.copyForm;
+          if (!validate(kind)) return;
+          copyText(buildMessage(kind)).then(function (ok) {
+            var hint = document.getElementById(kind + '-hint');
+            if (hint) hint.classList.add('show');
+            flashButton(btn, ok ? '복사되었습니다' : '복사 실패 — 직접 선택해 주세요');
+          });
         });
       });
     })();
