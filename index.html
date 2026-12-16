@@ -4,6 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>엠더블유솔루션 | 폐초경·특수금속 전문 매입</title>
+  <meta name="description" content="폐초경(엔드밀·인서트·덩어리·링비트)·하이스·특수금속 전문 매입 엠더블유솔루션. 오늘의 매입 단가 확인, 예상 견적 계산, 경기·영남 당일 출장 및 내방·전국 택배 매입." />
+  <meta name="theme-color" content="#0b0c0f" />
+  <link rel="icon" type="image/png" href="mw-logo.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="엠더블유솔루션 | 폐초경·특수금속 전문 매입" />
+  <meta property="og:description" content="폐초경(엔드밀·인서트·덩어리·링비트)·하이스·특수금속 전문 매입 엠더블유솔루션. 오늘의 매입 단가 확인, 예상 견적 계산, 경기·영남 당일 출장 및 내방·전국 택배 매입." />
+  <meta property="og:url" content="https://mwsolution-star.github.io/" />
+  <meta property="og:image" content="https://mwsolution-star.github.io/mw-logo.png" />
+  <meta property="og:site_name" content="엠더블유솔루션" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary" />
   <style>
     :root {
       --bg: #0c0e12;
@@ -710,7 +721,179 @@
       flex-shrink: 0;
     }
 
+    /* Channel & map links */
+    .hero-channels {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .hero-channels-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-dim);
+      letter-spacing: 0.06em;
+      margin-right: 2px;
+    }
+
+    .channel-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .channel-btn:hover {
+      border-color: var(--gold);
+      color: var(--gold-light);
+    }
+
+    .channel-ic {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .channel-btn.naver .channel-ic {
+      background: #03c75a;
+      color: #fff;
+    }
+
+    .channel-btn.daangn .channel-ic {
+      background: #ff6f0f;
+      color: #fff;
+    }
+
+    .loc-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .map-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: var(--surface-2);
+      border: 1px solid var(--border-soft);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .map-btn:hover {
+      border-color: var(--gold);
+      color: var(--gold-light);
+    }
+
+    .channel-strip {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .channel-strip {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .channel-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+    }
+
+    .channel-card:hover {
+      border-color: var(--gold);
+    }
+
+    .channel-card .channel-ic {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      font-size: 15px;
+    }
+
+    .channel-card.naver .channel-ic {
+      background: #03c75a;
+      color: #fff;
+    }
+
+    .channel-card.daangn .channel-ic {
+      background: #ff6f0f;
+      color: #fff;
+    }
+
+    .channel-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .channel-name {
+      font-size: 15px;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .channel-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .channel-go {
+      margin-left: auto;
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 800;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
     /* Footer */
+    .foot-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 16px;
+      margin-top: 14px;
+      font-size: 12px;
+    }
+
+    .foot-links a {
+      color: var(--text-muted);
+      font-weight: 700;
+    }
+
+    .foot-links a:hover {
+      color: var(--gold-light);
+    }
+
     footer {
       padding: 28px 0;
       font-size: 12px;
@@ -816,6 +999,16 @@
             <div class="stat-label">정산 속도</div>
             <div class="stat-value">당일 즉시 입금</div>
           </div>
+        </div>
+
+        <div class="hero-channels">
+          <span class="hero-channels-label">채널 바로가기</span>
+          <a class="channel-btn naver" href="https://blog.naver.com/mwsolution-" target="_blank" rel="noopener noreferrer">
+            <span class="channel-ic">N</span>네이버 블로그
+          </a>
+          <a class="channel-btn daangn" href="https://www.daangn.com/kr/local-profile/%EC%97%A0%EB%8D%94%EB%B8%94%EC%9C%A0%EC%86%94%EB%A3%A8%EC%85%98-1wsfqwty535k/" target="_blank" rel="noopener noreferrer">
+            <span class="channel-ic">당</span>당근 비즈프로필
+          </a>
         </div>
       </div>
     </section>
@@ -1068,6 +1261,10 @@
             <div class="loc-name">엠더블유솔루션 경기 본점</div>
             <div class="loc-addr">경기도 안산시 상록구 장상동 3-65<br />안산 · 시흥(시화·반월공단) · 화성 · 수원 · 평택 · 수도권 당일 출장</div>
             <a href="tel:010-2691-4296" class="loc-tel">📞 010-2691-4296</a>
+            <div class="loc-links">
+              <a class="map-btn" href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%82%B0%EC%8B%9C%20%EC%83%81%EB%A1%9D%EA%B5%AC%20%EC%9E%A5%EC%83%81%EB%8F%99%203-65" target="_blank" rel="noopener noreferrer">🗺 네이버지도</a>
+              <a class="map-btn" href="https://map.kakao.com/?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%82%B0%EC%8B%9C%20%EC%83%81%EB%A1%9D%EA%B5%AC%20%EC%9E%A5%EC%83%81%EB%8F%99%203-65" target="_blank" rel="noopener noreferrer">🧭 카카오맵</a>
+            </div>
           </div>
 
           <div class="loc-card">
@@ -1075,7 +1272,30 @@
             <div class="loc-name">엠더블유솔루션 영남 영업소</div>
             <div class="loc-addr">경상북도 성주군 선남면 나선로 1002-31<br />성주 · 대구 · 구미 · 칠곡 · 영천 · 경상권 당일 출장</div>
             <a href="tel:010-2858-0515" class="loc-tel">📞 010-2858-0515</a>
+            <div class="loc-links">
+              <a class="map-btn" href="https://map.naver.com/p/search/%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EC%84%B1%EC%A3%BC%EA%B5%B0%20%EC%84%A0%EB%82%A8%EB%A9%B4%20%EB%82%98%EC%84%A0%EB%A1%9C%201002-31" target="_blank" rel="noopener noreferrer">🗺 네이버지도</a>
+              <a class="map-btn" href="https://map.kakao.com/?q=%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EC%84%B1%EC%A3%BC%EA%B5%B0%20%EC%84%A0%EB%82%A8%EB%A9%B4%20%EB%82%98%EC%84%A0%EB%A1%9C%201002-31" target="_blank" rel="noopener noreferrer">🧭 카카오맵</a>
+            </div>
           </div>
+        </div>
+
+        <div class="channel-strip">
+          <a class="channel-card naver" href="https://blog.naver.com/mwsolution-" target="_blank" rel="noopener noreferrer">
+            <span class="channel-ic">N</span>
+            <span class="channel-text">
+              <span class="channel-name">네이버 블로그</span>
+              <span class="channel-desc">시황·단가표·현장 매입 후기</span>
+            </span>
+            <span class="channel-go">바로가기 →</span>
+          </a>
+          <a class="channel-card daangn" href="https://www.daangn.com/kr/local-profile/%EC%97%A0%EB%8D%94%EB%B8%94%EC%9C%A0%EC%86%94%EB%A3%A8%EC%85%98-1wsfqwty535k/" target="_blank" rel="noopener noreferrer">
+            <span class="channel-ic">당</span>
+            <span class="channel-text">
+              <span class="channel-name">당근 비즈프로필</span>
+              <span class="channel-desc">실시간 문의·거래 후기</span>
+            </span>
+            <span class="channel-go">바로가기 →</span>
+          </a>
         </div>
       </div>
     </section>
@@ -1122,6 +1342,12 @@
     <div class="container">
       엠더블유솔루션 (MW SOLUTION) · 폐초경 · 특수금속 전문 매입<br />
       경기 영업소: 경기도 안산시 상록구 장상동 3-65 (010-2691-4296) · 영남 영업소: 경북 성주군 선남면 나선로 1002-31 (010-2858-0515)
+      <div class="foot-links">
+        <a href="https://blog.naver.com/mwsolution-" target="_blank" rel="noopener noreferrer">네이버 블로그</a>
+        <a href="https://www.daangn.com/kr/local-profile/%EC%97%A0%EB%8D%94%EB%B8%94%EC%9C%A0%EC%86%94%EB%A3%A8%EC%85%98-1wsfqwty535k/" target="_blank" rel="noopener noreferrer">당근 비즈프로필</a>
+        <a href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%82%B0%EC%8B%9C%20%EC%83%81%EB%A1%9D%EA%B5%AC%20%EC%9E%A5%EC%83%81%EB%8F%99%203-65" target="_blank" rel="noopener noreferrer">경기 본점 지도</a>
+        <a href="https://map.naver.com/p/search/%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EC%84%B1%EC%A3%BC%EA%B5%B0%20%EC%84%A0%EB%82%A8%EB%A9%B4%20%EB%82%98%EC%84%A0%EB%A1%9C%201002-31" target="_blank" rel="noopener noreferrer">영남 영업소 지도</a>
+      </div>
     </div>
   </footer>
 
