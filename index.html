@@ -403,6 +403,199 @@
       line-height: 1.6;
     }
 
+    /* ---------- Price history ---------- */
+    .price-history { margin-top: 32px; }
+
+    .ph-head { margin-bottom: 14px; }
+
+    .ph-title {
+      font-size: clamp(17px, 2.1vw, 20px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .ph-sub { margin-top: 5px; font-size: 12.5px; color: var(--text-muted); }
+
+    .ph-table {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .ph-row {
+      display: grid;
+      grid-template-columns: 128px repeat(5, minmax(0, 1fr));
+    }
+
+    .ph-row + .ph-row { border-top: 1px solid var(--border-soft); }
+
+    .ph-headrow {
+      background: var(--surface-2);
+      border-bottom: 1px solid var(--border-soft);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+      letter-spacing: -0.01em;
+      line-height: 1.35;
+    }
+
+    .ph-headrow > div { padding: 11px 12px; text-align: right; }
+    .ph-headrow > div:first-child { text-align: left; color: var(--gold); white-space: nowrap; }
+
+    .ph-date {
+      padding: 14px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 5px;
+      border-right: 1px solid var(--border-soft);
+    }
+
+    .ph-date strong {
+      font-family: 'SFMono-Regular', ui-monospace, Menlo, monospace;
+      font-size: 14px;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    .ph-badge {
+      font-size: 10.5px;
+      font-weight: 800;
+      color: var(--gold-light);
+      background: var(--gold-dim);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 1px 6px;
+      line-height: 1.5;
+      white-space: nowrap;
+    }
+
+    .ph-badge.plain {
+      color: var(--text-muted);
+      background: var(--surface-2);
+      border-color: var(--border-soft);
+    }
+
+    .ph-row.latest { background: rgba(212, 175, 55, 0.045); }
+
+    .ph-cell {
+      padding: 12px;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 4px;
+    }
+
+    .ph-item-name { display: none; }
+
+    .ph-val {
+      font-family: 'SFMono-Regular', ui-monospace, Menlo, monospace;
+      font-size: 15px;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    .ph-val.na { color: var(--text-dim); font-weight: 600; }
+
+    .ph-delta {
+      font-family: 'SFMono-Regular', ui-monospace, Menlo, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 5px;
+      white-space: nowrap;
+      line-height: 1.55;
+    }
+
+    .ph-delta.up { color: #f0d57a; background: rgba(212, 175, 55, 0.13); }
+    .ph-delta.down { color: #8ab4ff; background: rgba(94, 146, 255, 0.13); }
+    .ph-delta.flat { color: var(--text-dim); background: var(--surface-2); }
+    .ph-delta.na { color: var(--text-dim); background: transparent; padding: 1px 0; font-family: inherit; font-weight: 600; }
+
+    .ph-more { margin-top: 12px; }
+
+    .ph-more > summary {
+      list-style: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 16px;
+      border: 1px solid var(--border-soft);
+      border-radius: 11px;
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    .ph-more > summary::-webkit-details-marker { display: none; }
+    .ph-more > summary:hover { border-color: var(--border); color: var(--gold-light); }
+    .ph-more > summary .ph-chev { color: var(--gold); font-size: 10px; transition: transform 0.2s ease; }
+    .ph-more[open] > summary { margin-bottom: 12px; border-color: var(--border); color: var(--gold-light); }
+    .ph-more[open] > summary .ph-chev { transform: rotate(180deg); }
+
+    .ph-foot { margin-top: 14px; font-size: 12px; color: var(--text-dim); line-height: 1.7; }
+
+    @media (max-width: 767px) {
+      .ph-headrow { display: none; }
+      .ph-table {
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        overflow: visible;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .ph-row {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        background: var(--surface);
+        border: 1px solid var(--border-soft);
+        border-radius: var(--radius);
+        overflow: hidden;
+      }
+      .ph-row + .ph-row { border-top: 1px solid var(--border-soft); }
+      .ph-row.latest { border-color: var(--border); }
+      .ph-date {
+        grid-column: 1 / -1;
+        flex-direction: row;
+        align-items: center;
+        gap: 8px;
+        padding: 11px 14px 10px;
+        border-right: none;
+        border-bottom: 1px solid var(--border-soft);
+      }
+      .ph-cell {
+        align-items: flex-start;
+        text-align: left;
+        padding: 10px 12px 11px;
+        gap: 3px;
+      }
+      .ph-item-name {
+        display: block;
+        font-size: 11px;
+        font-weight: 700;
+        color: var(--text-muted);
+        letter-spacing: -0.01em;
+        white-space: nowrap;
+      }
+      .ph-val { font-size: 14.5px; }
+      .ph-delta { font-size: 10.5px; padding: 1px 5px; }
+    }
+
     /* ---------- Calculator ---------- */
     .calc-box {
       background: var(--surface);
@@ -1256,6 +1449,105 @@
         <div class="notice-box">
           안내 · 폐초경·특수금속 시세는 매각 시점과 물량에 따라 변동 폭이 크며, 접합초경은 매입하지 않습니다.
           이물질 혼입 여부에 따라 선별 후 최종 정산됩니다.
+        </div>
+
+        <div class="price-history" id="price-history">
+          <div class="ph-head">
+            <div class="sec-kicker">Price History</div>
+            <h3 class="ph-title">날짜별 단가 변동 내역</h3>
+            <p class="ph-sub">1kg 기준(원) · 최신순 · 변동액은 직전 안내 단가 대비</p>
+          </div>
+
+          <div class="ph-table">
+            <div class="ph-row ph-headrow" aria-hidden="true">
+              <div>기준일</div>
+              <div>초경 엔드밀</div>
+              <div>초경 인서트</div>
+              <div>초경 덩어리</div>
+              <div>PCB 드릴비트 (링비트)</div>
+              <div>하이스 (HSS)</div>
+            </div>
+
+            <div class="ph-row latest">
+              <div class="ph-date">
+                <strong>2026.12.18</strong>
+                <span class="ph-badge">최신 기준</span>
+              </div>
+              <div class="ph-cell"><span class="ph-item-name">엔드밀</span><span class="ph-val">70,000</span><span class="ph-delta up">+5,000</span></div>
+              <div class="ph-cell"><span class="ph-item-name">인서트</span><span class="ph-val">55,000</span><span class="ph-delta up">+10,000</span></div>
+              <div class="ph-cell"><span class="ph-item-name">덩어리</span><span class="ph-val">40,000</span><span class="ph-delta up">+10,000</span></div>
+              <div class="ph-cell"><span class="ph-item-name">링비트</span><span class="ph-val">40,000</span><span class="ph-delta up">+10,000</span></div>
+              <div class="ph-cell"><span class="ph-item-name">하이스</span><span class="ph-val">4,000</span><span class="ph-delta flat">0</span></div>
+            </div>
+
+            <div class="ph-row">
+              <div class="ph-date">
+                <strong>2026.12.16</strong>
+              </div>
+              <div class="ph-cell"><span class="ph-item-name">엔드밀</span><span class="ph-val">65,000</span><span class="ph-delta down">-10,000</span></div>
+              <div class="ph-cell"><span class="ph-item-name">인서트</span><span class="ph-val">45,000</span><span class="ph-delta down">-15,000</span></div>
+              <div class="ph-cell"><span class="ph-item-name">덩어리</span><span class="ph-val">30,000</span><span class="ph-delta down">-15,000</span></div>
+              <div class="ph-cell"><span class="ph-item-name">링비트</span><span class="ph-val">30,000</span><span class="ph-delta down">-15,000</span></div>
+              <div class="ph-cell"><span class="ph-item-name">하이스</span><span class="ph-val">4,000</span><span class="ph-delta down">-1,000</span></div>
+            </div>
+
+            <div class="ph-row">
+              <div class="ph-date">
+                <strong>2026.12.03</strong>
+              </div>
+              <div class="ph-cell"><span class="ph-item-name">엔드밀</span><span class="ph-val">75,000</span><span class="ph-delta up">+5,000</span></div>
+              <div class="ph-cell"><span class="ph-item-name">인서트</span><span class="ph-val">60,000</span><span class="ph-delta up">+5,000</span></div>
+              <div class="ph-cell"><span class="ph-item-name">덩어리</span><span class="ph-val">45,000</span><span class="ph-delta flat">0</span></div>
+              <div class="ph-cell"><span class="ph-item-name">링비트</span><span class="ph-val">45,000</span><span class="ph-delta flat">0</span></div>
+              <div class="ph-cell"><span class="ph-item-name">하이스</span><span class="ph-val">5,000</span><span class="ph-delta flat">0</span></div>
+            </div>
+          </div>
+
+          <details class="ph-more">
+            <summary>이전 단가 이력 보기 (3건) <span class="ph-chev" aria-hidden="true">▼</span></summary>
+            <div class="ph-table">
+              <div class="ph-row">
+                <div class="ph-date">
+                  <strong>2026.12.02</strong>
+                </div>
+                <div class="ph-cell"><span class="ph-item-name">엔드밀</span><span class="ph-val">70,000</span><span class="ph-delta flat">0</span></div>
+                <div class="ph-cell"><span class="ph-item-name">인서트</span><span class="ph-val">55,000</span><span class="ph-delta down">-5,000</span></div>
+                <div class="ph-cell"><span class="ph-item-name">덩어리</span><span class="ph-val">45,000</span><span class="ph-delta down">-5,000</span></div>
+                <div class="ph-cell"><span class="ph-item-name">링비트</span><span class="ph-val">45,000</span><span class="ph-delta down">-10,000</span></div>
+                <div class="ph-cell"><span class="ph-item-name">하이스</span><span class="ph-val">5,000</span><span class="ph-delta down">-1,000</span></div>
+              </div>
+
+              <div class="ph-row">
+                <div class="ph-date">
+                  <strong>2026.12.01</strong>
+                </div>
+                <div class="ph-cell"><span class="ph-item-name">엔드밀</span><span class="ph-val">70,000</span><span class="ph-delta down">-10,000</span></div>
+                <div class="ph-cell"><span class="ph-item-name">인서트</span><span class="ph-val">60,000</span><span class="ph-delta down">-5,000</span></div>
+                <div class="ph-cell"><span class="ph-item-name">덩어리</span><span class="ph-val">50,000</span><span class="ph-delta down">-5,000</span></div>
+                <div class="ph-cell"><span class="ph-item-name">링비트</span><span class="ph-val na">—</span><span class="ph-delta na">당일 안내 없음</span></div>
+                <div class="ph-cell"><span class="ph-item-name">하이스</span><span class="ph-val na">—</span><span class="ph-delta na">당일 안내 없음</span></div>
+              </div>
+
+              <div class="ph-row">
+                <div class="ph-date">
+                  <strong>2026.11.30</strong>
+                  <span class="ph-badge plain">첫 안내 기준</span>
+                </div>
+                <div class="ph-cell"><span class="ph-item-name">엔드밀</span><span class="ph-val">80,000</span></div>
+                <div class="ph-cell"><span class="ph-item-name">인서트</span><span class="ph-val">65,000</span></div>
+                <div class="ph-cell"><span class="ph-item-name">덩어리</span><span class="ph-val">55,000</span></div>
+                <div class="ph-cell"><span class="ph-item-name">링비트</span><span class="ph-val">55,000</span></div>
+                <div class="ph-cell"><span class="ph-item-name">하이스</span><span class="ph-val">6,000</span></div>
+              </div>
+            </div>
+          </details>
+
+          <p class="ph-foot">
+            ※ 변동액은 직전에 안내한 단가 대비 원/kg 기준이며, 0은 변동 없음입니다.
+            2026.12.01에는 엔드밀·인서트·덩어리 3개 품목 단가만 안내되어 링비트·하이스는 공란(—)으로 표시했고, 12.02 링비트·하이스 변동액은 직전 안내일(11.30) 대비입니다.
+            2026.12.03 단가는 12.11 단가표까지 변동 없이 유지되었습니다.
+            단가는 매각 시점과 물량·선별 상태에 따라 언제든 변동될 수 있습니다.
+          </p>
         </div>
       </div>
     </section>
