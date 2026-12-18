@@ -2,7 +2,30 @@
 <html lang="ko" data-wide>
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta id="viewportMeta" name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <script>
+    (function () {
+      var KEY = 'mw_view_mode';
+      var META_MOBILE = 'width=device-width, initial-scale=1.0, viewport-fit=cover';
+      var META_PC = 'width=1200';
+      function read() {
+        try { return sessionStorage.getItem(KEY) === 'pc' ? 'pc' : 'mobile'; } catch (e) { return 'mobile'; }
+      }
+      function apply(mode, persist) {
+        var isPc = mode === 'pc';
+        var meta = document.getElementById('viewportMeta');
+        if (meta) meta.setAttribute('content', isPc ? META_PC : META_MOBILE);
+        document.documentElement.setAttribute('data-view-mode', isPc ? 'pc' : 'mobile');
+        if (persist) { try { sessionStorage.setItem(KEY, isPc ? 'pc' : 'mobile'); } catch (e) {} }
+        return isPc ? 'pc' : 'mobile';
+      }
+      window.mwViewMode = {
+        applySaved: function () { return apply(read(), true); },
+        set: function (mode) { return apply(mode, true); }
+      };
+      apply(read(), false);
+    })();
+  </script>
   <title>엠더블유솔루션 | 폐초경·특수금속 전문 매입</title>
   <meta name="description" content="폐초경(엔드밀·인서트·덩어리·링비트)·하이스·특수금속 전문 매입 엠더블유솔루션. 오늘의 매입 단가 확인, 예상 견적 계산, 경기·영남 당일 출장 및 내방·전국 택배 접수." />
   <meta name="keywords" content="폐초경, 폐초경 매입, 초경 매입, 초경 엔드밀, 초경 인서트, 초경 덩어리, PCB 드릴비트, 링비트, 폐하이스, 하이스 매입, 특수금속, 특수금속 매입, 텅스텐, 몰리브덴, 티타늄, 니켈합금, 초경 슬러지, XRF 성분분석, 안산 폐초경, 시흥 폐초경, 성주 폐초경, 엠더블유솔루션" />
@@ -161,8 +184,46 @@
 
     .header-cta .cta-short { display: none; }
 
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .view-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 9px 11px;
+      border-radius: 10px;
+      border: 1px solid var(--border-soft);
+      background: var(--surface-2);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1;
+      white-space: nowrap;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    .view-toggle:hover { color: var(--gold-light); border-color: var(--border); background: var(--gold-dim); }
+    .view-toggle:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
     @media (min-width: 1024px) {
       .nav-links { display: flex; }
+      .view-toggle { display: none; }
+      html[data-view-mode="pc"] .view-toggle { display: inline-flex; }
+    }
+
+    @media (min-width: 1024px) and (max-width: 1199px) {
+      html[data-view-mode="pc"] .header-inner { gap: 12px; }
+      html[data-view-mode="pc"] .nav-links { gap: 10px; font-size: 12.5px; }
+      html[data-view-mode="pc"] .view-toggle { padding: 8px 9px; font-size: 11.5px; }
     }
 
     /* ---------- Hero ---------- */
@@ -1625,6 +1686,26 @@
     .foot-links a { color: var(--text-muted); font-weight: 700; }
     .foot-links a:hover { color: var(--gold-light); }
 
+    .foot-view { margin-top: 16px; display: flex; justify-content: center; }
+    .foot-view-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      cursor: pointer;
+    }
+    .foot-view-toggle:hover { color: var(--gold-light); border-color: var(--border); background: var(--gold-dim); }
+    .foot-view-toggle:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
     /* ---------- Bottom bar ---------- */
     .bottom-bar {
       position: fixed;
@@ -1667,9 +1748,11 @@
       .brand-mark { width: 44px; height: 44px; }
       .brand-ko { font-size: 15.5px; }
       .brand-en { font-size: 8.5px; letter-spacing: 0.16em; margin-top: 4px; }
+      .header-actions { gap: 6px; }
       .header-cta { padding: 9px 13px; font-size: 12.5px; }
       .header-cta .cta-num { display: none; }
       .header-cta .cta-short { display: inline; }
+      .view-toggle { padding: 8px 9px; font-size: 11.5px; }
       .hero { padding: 48px 0 46px; }
       .hero-mark { width: 88px; height: 88px; }
       .hero-lead { font-size: 14.5px; }
@@ -1878,7 +1961,10 @@
         <a href="#apply">매입 접수</a>
         <a href="#locations">영업소</a>
       </nav>
-      <a href="tel:010-2691-4296" class="header-cta"><span class="cta-num">010-2691-4296</span><span class="cta-short">전화 상담</span></a>
+      <div class="header-actions">
+        <button type="button" class="view-toggle js-view-toggle" data-label-mobile="PC 버전" data-label-pc="모바일 보기" aria-label="PC 버전으로 보기">PC 버전</button>
+        <a href="tel:010-2691-4296" class="header-cta"><span class="cta-num">010-2691-4296</span><span class="cta-short">전화 상담</span></a>
+      </div>
     </div>
   </header>
 
@@ -2746,6 +2832,9 @@
         <a href="#board">고객문의</a>
         <a href="#apply">매입 접수 신청</a>
       </div>
+      <div class="foot-view">
+        <button type="button" class="foot-view-toggle js-view-toggle" data-label-mobile="PC 버전 보기" data-label-pc="모바일 버전 보기" aria-label="PC 버전으로 보기">PC 버전 보기</button>
+      </div>
     </div>
   </footer>
 
@@ -2756,6 +2845,29 @@
       <a href="#apply" class="bar-apply">매입 접수 신청</a>
     </div>
   </div>
+
+  <script>
+    (function () {
+      var api = window.mwViewMode;
+      if (!api) return;
+      var buttons = document.querySelectorAll('.js-view-toggle');
+      function render(mode) {
+        var isPc = mode === 'pc';
+        buttons.forEach(function (btn) {
+          btn.textContent = isPc ? btn.dataset.labelPc : btn.dataset.labelMobile;
+          btn.setAttribute('aria-label', isPc ? '모바일 버전으로 보기' : 'PC 버전으로 보기');
+        });
+      }
+      var current = api.applySaved();
+      render(current);
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          current = api.set(current === 'pc' ? 'mobile' : 'pc');
+          render(current);
+        });
+      });
+    })();
+  </script>
 
   <script>
     (function () {
