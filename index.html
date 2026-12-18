@@ -1192,7 +1192,7 @@
           <div>
             <div class="sec-kicker">Today's Buying Price</div>
             <h2 class="sec-title">오늘의 매입 단가표</h2>
-            <p class="sec-sub">1kg 기준 · 2026년 12월 16일</p>
+            <p class="sec-sub">1kg 기준 · 2026년 12월 18일</p>
           </div>
           <a class="sec-link" href="https://blog.naver.com/mwsolution-" target="_blank" rel="noopener noreferrer">주 4회 시황 · 단가 안내 →</a>
         </div>
@@ -1203,7 +1203,7 @@
               <h3 class="item-name">초경 엔드밀</h3>
               <span class="item-tag gold">주력 매입</span>
             </div>
-            <div class="price-val">65,000<small>원 / kg</small></div>
+            <div class="price-val">70,000<small>원 / kg</small></div>
             <div class="item-desc">연마봉 · 초경핀 · 초경드릴 등 순수 초경 절삭공구류</div>
           </div>
 
@@ -1212,7 +1212,7 @@
               <h3 class="item-name">초경 인서트</h3>
               <span class="item-tag gold">주력 매입</span>
             </div>
-            <div class="price-val">45,000<small>원 / kg</small></div>
+            <div class="price-val">55,000<small>원 / kg</small></div>
             <div class="item-desc">코팅·비코팅 인서트 팁, 밀링·선반용 폐팁 일체</div>
           </div>
 
@@ -1221,7 +1221,7 @@
               <h3 class="item-name">초경 덩어리류</h3>
               <span class="item-tag">현장 검수</span>
             </div>
-            <div class="price-val">30,000<small>원 / kg</small></div>
+            <div class="price-val">40,000<small>원 / kg</small></div>
             <div class="item-desc">초경 블럭 · 금형 소재 · 다이스 등 덩어리 자재</div>
           </div>
 
@@ -1230,7 +1230,7 @@
               <h3 class="item-name">PCB 드릴비트 (링비트)</h3>
               <span class="item-tag">링 무게 7% 차감</span>
             </div>
-            <div class="price-val">30,000<small>원 / kg</small></div>
+            <div class="price-val">40,000<small>원 / kg</small></div>
             <div class="item-desc">링 부착 상태 그대로 계근 시 링 무게 7% 감량 적용</div>
           </div>
 
@@ -1274,10 +1274,10 @@
           <div>
             <span class="field-label">1. 품목 선택</span>
             <div class="chip-group" id="itemChips">
-              <button type="button" class="chip active" data-name="초경 엔드밀" data-price="65000" data-deduct="0">엔드밀 (65,000원)</button>
-              <button type="button" class="chip" data-name="초경 인서트" data-price="45000" data-deduct="0">인서트 (45,000원)</button>
-              <button type="button" class="chip" data-name="초경 덩어리류" data-price="30000" data-deduct="0">덩어리류 (30,000원)</button>
-              <button type="button" class="chip" data-name="PCB 드릴비트 (링비트)" data-price="30000" data-deduct="0.07">링비트 (30,000원 · 7% 감량)</button>
+              <button type="button" class="chip active" data-name="초경 엔드밀" data-price="70000" data-deduct="0">엔드밀 (70,000원)</button>
+              <button type="button" class="chip" data-name="초경 인서트" data-price="55000" data-deduct="0">인서트 (55,000원)</button>
+              <button type="button" class="chip" data-name="초경 덩어리류" data-price="40000" data-deduct="0">덩어리류 (40,000원)</button>
+              <button type="button" class="chip" data-name="PCB 드릴비트 (링비트)" data-price="40000" data-deduct="0.07">링비트 (40,000원 · 7% 감량)</button>
               <button type="button" class="chip" data-name="하이스 (HSS)" data-price="4000" data-deduct="0">하이스 (4,000원)</button>
             </div>
 
@@ -1290,7 +1290,7 @@
 
           <div class="calc-result">
             <div class="calc-res-label" id="calcLabel">초경 엔드밀 · 10kg 기준 예상 금액</div>
-            <div class="calc-res-amount" id="calcAmount">650,000원</div>
+            <div class="calc-res-amount" id="calcAmount">700,000원</div>
             <div class="calc-res-sub" id="calcSub">
               실제 정산 금액은 현장 선별(이물질·혼합 여부) 및 전자저울 정밀 계근 결과에 따라 확정됩니다.
             </div>
@@ -1779,7 +1779,7 @@
       var calcAmount = document.getElementById('calcAmount');
       var calcSub = document.getElementById('calcSub');
 
-      var selected = { name: '초경 엔드밀', price: 65000, deduct: 0 };
+      var selected = { name: '초경 엔드밀', price: 70000, deduct: 0 };
 
       function updateCalc() {
         var w = Math.max(0, parseFloat(weightInput.value) || 0);
