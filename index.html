@@ -1532,6 +1532,20 @@
     /* ---------- Footer ---------- */
     footer { padding: 34px 0 30px; font-size: 12px; color: var(--text-dim); text-align: center; line-height: 1.8; }
 
+    .foot-biz {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 2px 0;
+      margin-top: 10px;
+      font-size: 12px;
+      line-height: 1.7;
+      color: var(--text-dim);
+    }
+    .foot-biz span { white-space: nowrap; }
+    .foot-biz span:not(:last-child)::after { content: "·"; margin: 0 8px; color: var(--text-dim); }
+
     .foot-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 16px; margin-top: 16px; font-size: 12px; }
     .foot-links a { color: var(--text-muted); font-weight: 700; }
     .foot-links a:hover { color: var(--gold-light); }
@@ -1642,6 +1656,12 @@
         "image": "https://mwsolution.kr/og-image.png",
         "description": "폐초경(엔드밀·인서트·덩어리·링비트)·하이스·특수금속 전문 매입 엠더블유솔루션. XRF 성분분석과 참관 전자저울 계근, 당일 계좌 정산.",
         "telephone": "+82-10-2691-4296",
+        "taxID": "829-22-02401",
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "사업자등록번호",
+          "value": "829-22-02401"
+        },
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "상록구 장상동 3-65",
@@ -2673,6 +2693,12 @@
     <div class="container">
       엠더블유솔루션 (MW SOLUTION) · 폐초경 · 특수금속 전문 매입<br />
       경기 본점: 경기도 안산시 상록구 장상동 3-65 (010-2691-4296) · 영남 영업소: 경상북도 성주군 선남면 나선로 1002-31 (010-2691-4296)
+      <p class="foot-biz">
+        <span>상호: 엠더블유솔루션</span>
+        <span>대표: 윤명원</span>
+        <span>사업자등록번호: 829-22-02401</span>
+        <span>문의: 010-2691-4296</span>
+      </p>
       <div class="foot-links">
         <a href="https://blog.naver.com/mwsolution-" target="_blank" rel="noopener noreferrer">네이버 블로그</a>
         <a href="https://www.daangn.com/kr/local-profile/%EC%97%A0%EB%8D%94%EB%B8%94%EC%9C%A0%EC%86%94%EB%A3%A8%EC%85%98-1wsfqwty535k/" target="_blank" rel="noopener noreferrer">당근 비즈프로필</a>
