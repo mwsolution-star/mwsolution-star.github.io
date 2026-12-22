@@ -1643,8 +1643,8 @@
 
     /* ---------- Keyword landing pages ---------- */
     .guide-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
-    @media (min-width: 640px) { .guide-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (min-width: 1000px) { .guide-grid { grid-template-columns: repeat(4, 1fr); } }
+    @media (min-width: 640px) { .guide-grid { grid-template-columns: repeat(2, 1fr); } .guide-grid .guide-card:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+    @media (min-width: 1000px) { .guide-grid { grid-template-columns: repeat(3, 1fr); } .guide-grid .guide-card:last-child:nth-child(odd) { grid-column: auto; } }
 
     .guide-card {
       display: flex;
@@ -2750,6 +2750,36 @@
             <span class="guide-kicker">품목 · 단가 · 선별 기준</span>
             <span class="guide-title">폐초경 품목·단가·선별 기준 안내</span>
             <span class="guide-desc">엔드밀·인서트·덩어리·링비트·하이스 실사진과 XRF·접합초경 안내</span>
+            <span class="guide-go">자세히 보기 →</span>
+          </a>
+          <a class="guide-card" href="hwaseong-balan.html">
+            <span class="guide-kicker">화성 · 발안 · 향남 · 동탄</span>
+            <span class="guide-title">화성·발안·향남·동탄 산단 폐초경 매입</span>
+            <span class="guide-desc">발안일반산단·향남·정남·동탄테크노밸리 자동차부품·금형·반도체 장비 가공 당일 출장 안내</span>
+            <span class="guide-go">자세히 보기 →</span>
+          </a>
+          <a class="guide-card" href="pyeongtaek-poseung.html">
+            <span class="guide-kicker">평택 · 포승 · 송탄 · 고덕</span>
+            <span class="guide-title">평택·포승·송탄·고덕 산단 폐초경 매입</span>
+            <span class="guide-desc">포승국가산단·송탄·진위·칠괴·고덕 배후 반도체 장비·대형 기계·물류 가공 출장·정기 매입 안내</span>
+            <span class="guide-go">자세히 보기 →</span>
+          </a>
+          <a class="guide-card" href="cheonan-asan.html">
+            <span class="guide-kicker">천안 · 아산 산업단지</span>
+            <span class="guide-title">천안·아산 산업단지 폐초경 매입</span>
+            <span class="guide-desc">천안 2·3·4산단·아산테크노밸리·인주산단 디스플레이·2차전지·자동차부품 출장·택배 안내</span>
+            <span class="guide-go">자세히 보기 →</span>
+          </a>
+          <a class="guide-card" href="daegu-gumi.html">
+            <span class="guide-kicker">대구 성서 · 구미 국가산단</span>
+            <span class="guide-title">대구 성서·구미 국가산단 폐초경 매입</span>
+            <span class="guide-desc">성서·달성산단·구미 1~5국가산단·왜관산단 성주 영남 영업소 20~40분 당일 출장 안내</span>
+            <span class="guide-go">자세히 보기 →</span>
+          </a>
+          <a class="guide-card" href="changwon-busan.html">
+            <span class="guide-kicker">창원 · 김해 · 부산 녹산</span>
+            <span class="guide-title">창원·김해·부산 녹산공단 폐초경 매입</span>
+            <span class="guide-desc">창원 국가산단·김해·부산 녹산/신평장림 기계·방산·조선기자재 대량 출장·택배 안내</span>
             <span class="guide-go">자세히 보기 →</span>
           </a>
         </div>
