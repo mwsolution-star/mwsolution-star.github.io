@@ -576,17 +576,6 @@ footer a:hover { color: var(--gold-light); }
 .bar-sms { background: var(--surface-2); border: 1px solid var(--border); color: var(--gold-light); }
 .bar-apply { background: linear-gradient(135deg, var(--gold-light), var(--gold)); color: #17130a; }
 
-@media (max-width: 420px) {
-  .bottom-inner { gap: 6px; }
-  .bottom-inner a { padding: 12px 5px; font-size: 12.5px; }
-  .header-inner { padding-left: 14px; padding-right: 14px; gap: 8px; }
-  .brand { gap: 9px; }
-  .brand-mark { width: 40px; height: 40px; }
-  .brand-ko { font-size: 15px; }
-  .view-toggle { padding: 8px 7px; font-size: 11px; }
-  .header-cta { padding: 8px 10px; font-size: 12px; }
-}
-
 /* ---------- Mobile ---------- */
 @media (max-width: 767px) {
   .header-inner { height: 70px; gap: 10px; }
@@ -602,6 +591,17 @@ footer a:hover { color: var(--gold-light); }
   .lp-lead { font-size: 14.5px; }
   .btn { padding: 14px 20px; font-size: 14.5px; }
   main .sec { padding: 42px 0; }
+}
+
+@media (max-width: 420px) {
+  .bottom-inner { gap: 6px; }
+  .bottom-inner a { padding: 12px 5px; font-size: 12.5px; }
+  .header-inner { padding-left: 14px; padding-right: 14px; gap: 8px; }
+  .brand { gap: 9px; }
+  .brand-mark { width: 40px; height: 40px; }
+  .brand-ko { font-size: 15px; }
+  .view-toggle { padding: 8px 7px; font-size: 11px; }
+  .header-cta { padding: 8px 10px; font-size: 12px; }
 }
 
 @media (max-width: 350px) {
