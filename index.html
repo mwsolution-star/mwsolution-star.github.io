@@ -1640,6 +1640,27 @@
       .brand-en { display: none; }
       .view-toggle { padding: 8px 6px; }
     }
+
+    /* ---------- Keyword landing pages ---------- */
+    .guide-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    @media (min-width: 640px) { .guide-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1000px) { .guide-grid { grid-template-columns: repeat(4, 1fr); } }
+
+    .guide-card {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 18px;
+      transition: border-color 0.18s ease, transform 0.18s ease;
+    }
+    .guide-card:hover { border-color: var(--border); transform: translateY(-2px); }
+    .guide-kicker { font-size: 10.5px; font-weight: 800; color: var(--gold); letter-spacing: 0.1em; text-transform: uppercase; }
+    .guide-title { font-size: 15px; font-weight: 800; letter-spacing: -0.02em; }
+    .guide-desc { font-size: 12.5px; color: var(--text-muted); line-height: 1.6; }
+    .guide-go { margin-top: auto; padding-top: 8px; font-size: 12.5px; font-weight: 800; color: var(--gold); }
   </style>
 
   <script type="application/ld+json">
@@ -2692,6 +2713,45 @@
             </h3>
             <div class="faq-a">접합초경은 매입하지 않으며, 여러 품목이 섞여 있는 경우 현장에서 품목별로 분리 선별한 뒤 각각의 단가로 계산해 드립니다.</div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="guides" style="border-bottom:none;">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker">Guides</div>
+            <h2 class="sec-title">지역·품목별 전용 안내</h2>
+            <p class="sec-sub">권역별 폐초경 출장 매입 안내와 품목·단가·선별 기준을 자세히 정리했습니다.</p>
+          </div>
+        </div>
+
+        <div class="guide-grid">
+          <a class="guide-card" href="ansan-sihwa.html">
+            <span class="guide-kicker">안산 · 시화 · 화성</span>
+            <span class="guide-title">안산·시화공단 폐초경 출장 매입</span>
+            <span class="guide-desc">반월공단·시화공단·정왕동·시화MTV·화성 권역 출장 매입 안내</span>
+            <span class="guide-go">자세히 보기 →</span>
+          </a>
+          <a class="guide-card" href="incheon-namdong.html">
+            <span class="guide-kicker">인천 · 남동 · 청라 · 검단</span>
+            <span class="guide-title">인천·남동공단 폐초경 출장 매입</span>
+            <span class="guide-desc">남동공단·청라·부평·서구·검단 권역 출장 매입 안내</span>
+            <span class="guide-go">자세히 보기 →</span>
+          </a>
+          <a class="guide-card" href="seongju-gyeongbuk.html">
+            <span class="guide-kicker">성주 · 대구 · 구미 · 창원</span>
+            <span class="guide-title">성주·경북 경상권 출장·택배 매입</span>
+            <span class="guide-desc">영남 영업소 기준 성주·대구·구미·칠곡·창원 매입 안내</span>
+            <span class="guide-go">자세히 보기 →</span>
+          </a>
+          <a class="guide-card" href="items-price-guide.html">
+            <span class="guide-kicker">품목 · 단가 · 선별 기준</span>
+            <span class="guide-title">폐초경 품목·단가·선별 기준 안내</span>
+            <span class="guide-desc">엔드밀·인서트·덩어리·링비트·하이스 실사진과 XRF·접합초경 안내</span>
+            <span class="guide-go">자세히 보기 →</span>
+          </a>
         </div>
       </div>
     </section>

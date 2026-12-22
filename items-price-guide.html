@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8" />
+  <meta id="viewportMeta" name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <script>
+    (function () {
+      var KEY = 'mw_view_mode';
+      var META_MOBILE = 'width=device-width, initial-scale=1.0, viewport-fit=cover';
+      var META_PC = 'width=1200';
+      function read() {
+        try { return sessionStorage.getItem(KEY) === 'pc' ? 'pc' : 'mobile'; } catch (e) { return 'mobile'; }
+      }
+      function apply(mode, persist) {
+        var isPc = mode === 'pc';
+        var meta = document.getElementById('viewportMeta');
+        if (meta) meta.setAttribute('content', isPc ? META_PC : META_MOBILE);
+        document.documentElement.setAttribute('data-view-mode', isPc ? 'pc' : 'mobile');
+        if (persist) { try { sessionStorage.setItem(KEY, isPc ? 'pc' : 'mobile'); } catch (e) {} }
+        return isPc ? 'pc' : 'mobile';
+      }
+      window.mwViewMode = {
+        applySaved: function () { return apply(read(), true); },
+        set: function (mode) { return apply(mode, true); }
+      };
+      apply(read(), false);
+    })();
+  </script>
+  <title>폐초경 품목·단가·선별 기준 안내 | 엔드밀·인서트·덩어리·링비트·하이스 | 엠더블유솔루션</title>
+  <meta name="description" content="폐초경 품목·단가·선별 기준 안내. 초경 엔드밀 70,000원, 인서트 55,000원, 덩어리 40,000원, PCB 드릴비트(링비트) 40,000원(링 무게 7% 차감), 하이스 4,000원(1kg 기준). XRF 성분분석과 접합초경 매입 불가 안내까지 엠더블유솔루션 010-2691-4296." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://mwsolution.kr/items-price-guide.html" />
+  <meta name="theme-color" content="#0b0c0f" />
+  <link rel="icon" type="image/png" href="mw-logo.png" />
+  <link rel="stylesheet" href="pages.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="폐초경 품목·단가·선별 기준 안내 | 엔드밀·인서트·덩어리·링비트·하이스 | 엠더블유솔루션" />
+  <meta property="og:description" content="폐초경 매입 품목 5종의 실사진과 기준 단가, 선별 기준 안내. XRF 성분분석, 링 무게 7% 차감, 접합초경 매입 불가." />
+  <meta property="og:url" content="https://mwsolution.kr/items-price-guide.html" />
+  <meta property="og:image" content="https://mwsolution.kr/og-image.png" />
+  <meta property="og:image:secure_url" content="https://mwsolution.kr/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="엠더블유솔루션 - 폐초경 품목·단가·선별 기준 안내" />
+  <meta property="og:site_name" content="엠더블유솔루션" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="폐초경 품목·단가·선별 기준 안내 | 엔드밀·인서트·덩어리·링비트·하이스 | 엠더블유솔루션" />
+  <meta name="twitter:description" content="폐초경 매입 품목 5종의 실사진과 기준 단가, 선별 기준 안내. XRF 성분분석, 링 무게 7% 차감, 접합초경 매입 불가." />
+  <meta name="twitter:image" content="https://mwsolution.kr/og-image.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": "https://mwsolution.kr/items-price-guide.html#service",
+        "name": "폐초경 품목·단가·선별 기준 안내",
+        "serviceType": "폐초경·특수금속 품목별 매입",
+        "description": "초경 엔드밀·인서트·덩어리·PCB 드릴비트(링비트)·하이스(HSS)의 품목별 실사진과 매입 단가, 선별 기준을 안내합니다. XRF 성분분석으로 특수금속을 판별하며 접합초경은 매입하지 않습니다.",
+        "url": "https://mwsolution.kr/items-price-guide.html",
+        "provider": {
+          "@type": "LocalBusiness",
+          "@id": "https://mwsolution.kr/#business",
+          "name": "엠더블유솔루션",
+          "alternateName": "MW SOLUTION",
+          "url": "https://mwsolution.kr/",
+          "telephone": "+82-10-2691-4296",
+          "taxID": "829-22-02401",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "상록구 장상동 3-65",
+            "addressLocality": "안산시",
+            "addressRegion": "경기도",
+            "addressCountry": "KR"
+          }
+        },
+        "areaServed": [
+          { "@type": "Country", "name": "대한민국" },
+          { "@type": "City", "name": "안산시" },
+          { "@type": "City", "name": "시흥시" },
+          { "@type": "City", "name": "인천광역시" },
+          { "@type": "City", "name": "대구광역시" },
+          { "@type": "City", "name": "성주군" }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "폐초경 품목별 매입 단가 (1kg 기준)",
+          "itemListElement": [
+            { "@type": "ListItem", "item": { "@type": "Service", "name": "초경 엔드밀 매입" } },
+            { "@type": "ListItem", "item": { "@type": "Service", "name": "초경 인서트 매입" } },
+            { "@type": "ListItem", "item": { "@type": "Service", "name": "초경 덩어리류 매입" } },
+            { "@type": "ListItem", "item": { "@type": "Service", "name": "PCB 드릴비트(링비트) 매입" } },
+            { "@type": "ListItem", "item": { "@type": "Service", "name": "하이스(HSS) 매입" } },
+            { "@type": "ListItem", "item": { "@type": "Service", "name": "초경 슬러지·특수금속 XRF 성분분석 견적" } }
+          ]
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "엠더블유솔루션", "item": "https://mwsolution.kr/" },
+          { "@type": "ListItem", "position": 2, "name": "폐초경 품목·단가·선별 기준 안내", "item": "https://mwsolution.kr/items-price-guide.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="엠더블유솔루션 홈">
+        <img src="mw-mark.png" class="brand-mark" alt="엠더블유솔루션 로고" />
+        <span class="brand-words">
+          <span class="brand-ko">엠더블유솔루션</span>
+          <span class="brand-en">MW SOLUTION</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="주요 메뉴">
+        <a href="index.html#prices">매입 단가표</a>
+        <a href="items-price-guide.html">품목·단가 안내</a>
+        <a href="ansan-sihwa.html">안산·시화</a>
+        <a href="incheon-namdong.html">인천·남동</a>
+        <a href="seongju-gyeongbuk.html">성주·경상</a>
+        <a href="index.html#locations">영업소</a>
+        <a href="index.html#apply">매입 접수</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="view-toggle js-view-toggle" data-label-mobile="PC 버전" data-label-pc="모바일 보기" aria-label="PC 버전으로 보기">PC 버전</button>
+        <a href="tel:01026914296" class="header-cta"><span class="cta-num">010-2691-4296</span><span class="cta-short">전화 상담</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <nav class="crumb" aria-label="현재 위치">
+      <div class="container">
+        <ol>
+          <li><a href="index.html">홈</a></li>
+          <li><span aria-current="page">폐초경 품목·단가·선별 기준 안내</span></li>
+        </ol>
+      </div>
+    </nav>
+
+    <section class="lp-hero">
+      <div class="container">
+        <span class="hero-kicker">폐초경 품목 · 단가 · 선별 기준</span>
+        <h1>폐초경 품목·단가<br /><span>선별 기준 안내</span></h1>
+        <p class="lp-lead">
+          엠더블유솔루션이 매입하는 폐초경 5개 품목을 실제 사진과 함께 정리했습니다.
+          품목별 기준 단가와 함께, 현장 선별 기준과 XRF 성분분석·접합초경 매입 불가 안내까지 미리 확인해 보세요.
+        </p>
+        <div class="hero-actions">
+          <a href="tel:01026914296" class="btn btn-primary">전화 상담 010-2691-4296</a>
+          <a href="sms:01026914296" class="btn btn-ghost">문자로 사진 보내고 견적 받기</a>
+        </div>
+        <ul class="trust-row">
+          <li>실제 매입 품목 실사진</li>
+          <li>1kg 기준 단가</li>
+          <li>XRF 성분분석</li>
+          <li>참관 전자저울 계근</li>
+          <li>당일 계좌 정산</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" id="items">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker">Purchase Items</div>
+            <h2 class="sec-title">품목별 매입 단가 (1kg 기준)</h2>
+            <p class="sec-sub">2026년 12월 18일 기준 · 시세·물량·선별 상태에 따라 변동될 수 있습니다.</p>
+          </div>
+          <a class="sec-link" href="index.html#prices">홈 단가표 · 변동 내역 보기 →</a>
+        </div>
+
+        <div class="item-grid">
+          <div class="item-card featured">
+            <div class="item-media">
+              <img src="items/endmill.png" alt="폐초경 엔드밀 실사 사진" width="1152" height="864" loading="lazy" decoding="async" />
+            </div>
+            <div class="item-body">
+              <div class="item-top">
+                <h3 class="item-name">초경 엔드밀</h3>
+                <span class="item-tag gold">주력 매입</span>
+              </div>
+              <div class="item-val">70,000<small>원 / kg</small></div>
+              <div class="item-desc">엔드밀·드릴·연마봉·초경핀 등 순수 초경 절삭공구류. 다른 금속이 접합된 공구는 제외되며, 절삭유·이물질을 털어 보내주시면 선별이 빠릅니다.</div>
+            </div>
+          </div>
+
+          <div class="item-card featured">
+            <div class="item-media">
+              <img src="items/insert.png" alt="폐초경 인서트 팁 실사 사진" width="1152" height="864" loading="lazy" decoding="async" />
+            </div>
+            <div class="item-body">
+              <div class="item-top">
+                <h3 class="item-name">초경 인서트</h3>
+                <span class="item-tag gold">주력 매입</span>
+              </div>
+              <div class="item-val">55,000<small>원 / kg</small></div>
+              <div class="item-desc">코팅·비코팅 인서트 팁, 밀링·선반용 폐팁 일체. 트레이·포장재 등 이물질은 분리해 주시면 선별이 빠릅니다.</div>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="item-media">
+              <img src="items/lump.png" alt="초경 덩어리·블록 실사 사진" width="1152" height="864" loading="lazy" decoding="async" />
+            </div>
+            <div class="item-body">
+              <div class="item-top">
+                <h3 class="item-name">초경 덩어리류</h3>
+                <span class="item-tag">현장 검수</span>
+              </div>
+              <div class="item-val">40,000<small>원 / kg</small></div>
+              <div class="item-desc">초경 블럭·금형 소재·다이스·롤 등 덩어리 자재. 소재 상태에 따라 현장 검수 후 최종 정산합니다.</div>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="item-media">
+              <img src="items/ringbit.png" alt="PCB 드릴비트(링비트) 실사 사진" width="1152" height="864" loading="lazy" decoding="async" />
+            </div>
+            <div class="item-body">
+              <div class="item-top">
+                <h3 class="item-name">PCB 드릴비트 (링비트)</h3>
+                <span class="item-tag">링 무게 7% 차감</span>
+              </div>
+              <div class="item-val">40,000<small>원 / kg</small></div>
+              <div class="item-desc">링 부착 상태 그대로 계근할 때 링 무게 7%를 감량 적용합니다.</div>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="item-media">
+              <img src="items/hss.png" alt="하이스(HSS) 드릴·탭 공구류 실사 사진" width="1152" height="864" loading="lazy" decoding="async" />
+            </div>
+            <div class="item-body">
+              <div class="item-top">
+                <h3 class="item-name">하이스 (HSS)</h3>
+                <span class="item-tag">특수금속</span>
+              </div>
+              <div class="item-val">4,000<small>원 / kg</small></div>
+              <div class="item-desc">하이스 드릴·탭·바이트·엔드밀·호브·브로치·펀치 등 고속도강 공구류. 초경과 섞여 있으면 분리 선별 후 각 단가를 적용합니다.</div>
+            </div>
+          </div>
+
+          <div class="item-card">
+            <div class="item-media ask-media" aria-hidden="true">
+              <div class="ask-visual">
+                <span class="ask-mark">XRF</span>
+                <span class="ask-text">성분분석 · 현장 별도 견적</span>
+              </div>
+            </div>
+            <div class="item-body">
+              <div class="item-top">
+                <h3 class="item-name">기타 특수금속 · 슬러지</h3>
+                <span class="item-tag">XRF 견적</span>
+              </div>
+              <div class="item-val ask">성분 · 현장 별도 문의</div>
+              <div class="item-desc">텅스텐(W)·몰리브덴(Mo)·탄탈륨·티타늄(Ti)·니켈합금(인코넬·모넬·하스텔로이)·초경 슬러지(습식·건식). XRF 성분분석 후 별도 견적을 드립니다.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="notice-box">
+          안내 · 위 단가는 1kg 기준 기준 단가이며 매각 시점·물량·선별 상태에 따라 변동될 수 있습니다. 시세는 내려갈 수도 있어, 물량이 모이면 매각 적기를 전화로 먼저 확인해 보시길 권해 드립니다.
+          접합초경은 매입하지 않습니다.
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="criteria">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker">Selection Criteria</div>
+            <h2 class="sec-title">선별 기준 · 정산 원칙</h2>
+            <p class="sec-sub">같은 물량이라도 선별 상태에 따라 정산 금액이 달라집니다. 아래 기준을 확인해 주세요.</p>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="cmp">
+            <thead>
+              <tr>
+                <th scope="col">구분</th>
+                <th scope="col">기준</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">순수 초경 여부</th>
+                <td>초경 엔드밀·드릴·연마봉·초경핀·인서트·덩어리류는 순수 초경 물량으로 분류해 각 품목 단가를 적용합니다. 다른 소재가 접합된 <strong>접합초경</strong>은 매입하지 않습니다.</td>
+              </tr>
+              <tr>
+                <th scope="row">혼합 보관</th>
+                <td>엔드밀·인서트·덩어리·링비트·하이스가 섞여 있어도 현장에서 품목별로 분리 선별한 뒤 각각의 단가로 계산합니다. 미리 품목별로 나눠 두시면 계근이 더 빠릅니다.</td>
+              </tr>
+              <tr>
+                <th scope="row">링비트(PCB 드릴비트)</th>
+                <td>덩어리류와 같은 단가를 적용하며, 링이 부착된 상태 그대로 계근할 때 <strong>링 무게 7%를 차감</strong>합니다.</td>
+              </tr>
+              <tr>
+                <th scope="row">하이스(HSS)</th>
+                <td>하이스 드릴·탭·바이트 등 고속도강 공구류는 별도 단가를 적용합니다. 초경과 혼합 시 분리 선별 후 단가를 계산합니다.</td>
+              </tr>
+              <tr>
+                <th scope="row">이물질 · 오염</th>
+                <td>마대·트레이·포장재·철 부품 등 이물질은 선별 후 제외하며, 정상 물량만 전자저울로 계근합니다.</td>
+              </tr>
+              <tr>
+                <th scope="row">특수금속 · 슬러지</th>
+                <td>텅스텐·몰리브덴·탄탈륨·티타늄·니켈합금과 초경 슬러지는 XRF 성분분석기로 성분을 확인한 뒤 별도 견적을 드립니다.</td>
+              </tr>
+              <tr>
+                <th scope="row">계근 · 정산</th>
+                <td>출장·내방은 고객님 앞에서 참관 전자저울 계근, 택배는 입고 후 선별·계근 결과를 안내드리고 당일 계좌로 정산합니다.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="not-accepted">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker">Notice</div>
+            <h2 class="sec-title">접합초경은 매입하지 않습니다</h2>
+            <p class="sec-sub">선별 과정에서 접합초경이 확인되면 매입 대상에서 제외됩니다.</p>
+          </div>
+        </div>
+
+        <div class="card-grid two">
+          <div class="info-card">
+            <h3>접합초경 · 매입 불가</h3>
+            <p>서로 다른 소재를 접합한 접합초경은 매입하지 않습니다. 보내시기 전에 순수 초경 물량과 분리해 주세요.</p>
+            <ul class="bullet-list">
+              <li><strong>매입 불가</strong> : 접합초경</li>
+              <li><strong>매입 가능</strong> : 순수 초경 엔드밀·인서트·드릴·연마봉·초경핀·덩어리·링비트</li>
+              <li>혼합 물량은 현장에서 분리 선별 후 각 단가 적용</li>
+            </ul>
+          </div>
+          <div class="info-card">
+            <h3>XRF 성분분석 안내</h3>
+            <p>겉모습만으로 구분이 어려운 합금은 XRF 성분분석기로 성분을 판별합니다. 현장에서 결과를 함께 확인하실 수 있습니다.</p>
+            <ul class="bullet-list">
+              <li><strong>대상</strong> : 텅스텐·몰리브덴·탄탈륨·티타늄·니켈합금(인코넬·모넬·하스텔로이) 등 특수금속</li>
+              <li><strong>견적</strong> : 성분 분석 결과와 물량에 따라 별도 견적</li>
+              <li><strong>초경 슬러지</strong> : 습식·건식 모두 상담 가능</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="process">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker">Process</div>
+            <h2 class="sec-title">사진 보내고 견적 받는 방법</h2>
+            <p class="sec-sub">품목 사진과 대략적인 중량만 알려주시면 기준 단가와 진행 방법을 안내해 드립니다.</p>
+          </div>
+        </div>
+
+        <div class="steps four">
+          <div class="step">
+            <div class="step-num">STEP 01</div>
+            <h3 class="step-title">품목 사진 · 중량 문자</h3>
+            <div class="step-desc">품목이 보이도록 사진을 찍어 대략적인 중량과 함께 010-2691-4296으로 문자 보내주세요.</div>
+          </div>
+          <div class="step">
+            <div class="step-num">STEP 02</div>
+            <h3 class="step-title">단가 · 진행 방법 안내</h3>
+            <div class="step-desc">품목 구성과 선별 상태를 확인한 뒤 기준 단가와 출장·내방·택배 중 편한 방법을 안내합니다.</div>
+          </div>
+          <div class="step">
+            <div class="step-num">STEP 03</div>
+            <h3 class="step-title">선별 · XRF · 계근</h3>
+            <div class="step-desc">현장 또는 입고 후 품목별 분리 선별, 필요 시 XRF 성분분석, 전자저울 정밀 계근을 진행합니다.</div>
+          </div>
+          <div class="step">
+            <div class="step-num">STEP 04</div>
+            <h3 class="step-title">당일 계좌 정산</h3>
+            <div class="step-desc">계근 결과를 확인하시면 안내드린 단가 그대로 당일 계좌로 정산해 드립니다.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="faq">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker">FAQ</div>
+            <h2 class="sec-title">품목·단가·선별 기준 자주 묻는 질문</h2>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq" open>
+            <summary>접합초경은 왜 매입하지 않나요?</summary>
+            <div class="faq-a">접합초경은 서로 다른 소재를 접합한 제품이라 순수 초경 물량과 분리해 처리해야 하기 때문입니다. 엠더블유솔루션은 접합초경을 매입하지 않으며, 보내시기 전에 순수 초경 물량과 분리해 주시면 됩니다.</div>
+          </details>
+          <details class="faq">
+            <summary>PCB 드릴비트(링비트)의 7% 차감은 무엇인가요?</summary>
+            <div class="faq-a">PCB 드릴비트에 링이 붙어 있는 상태 그대로 계근할 때, 링 무게를 감안해 전체 중량의 7%를 빼고 정산하는 기준입니다.</div>
+          </details>
+          <details class="faq">
+            <summary>여러 품목이 섞여 있어도 매입되나요?</summary>
+            <div class="faq-a">네, 엔드밀·인서트·덩어리·링비트·하이스가 섞여 있어도 현장에서 품목별로 분리 선별한 뒤 각각의 단가로 계산해 드립니다. 초경과 하이스가 섞인 경우에도 분리 선별 후 각 단가를 적용합니다.</div>
+          </details>
+          <details class="faq">
+            <summary>XRF 성분분석은 어떤 품목에 하나요?</summary>
+            <div class="faq-a">겉모습으로 구분이 어려운 특수금속 합금(텅스텐·몰리브덴·탄탈륨·티타늄·니켈합금 등)과 초경 슬러지 등에 XRF 성분분석기로 성분을 확인합니다. 분석 결과와 물량에 따라 별도 견적을 드립니다.</div>
+          </details>
+          <details class="faq">
+            <summary>단가는 얼마나 자주 바뀌나요?</summary>
+            <div class="faq-a">폐초경 시세는 매각 시점과 물량·선별 상태에 따라 변동 폭이 큽니다. 홈페이지 단가표의 날짜별 변동 내역을 참고하시고, 실제 매각 전에는 전화·문자로 당일 기준 단가를 확인해 주세요.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="cta">
+      <div class="container">
+        <div class="cta-band">
+          <h2>품목 사진만 보내주시면 기준 단가를 안내해 드립니다</h2>
+          <p>엔드밀·인서트·덩어리·링비트·하이스·특수금속까지, 모아두신 품목 사진과 대략적인 중량을 문자로 보내주세요.</p>
+          <div class="hero-actions">
+            <a href="tel:01026914296" class="btn btn-primary">전화 상담 <span class="cta-tel">010-2691-4296</span></a>
+            <a href="sms:01026914296" class="btn btn-ghost">문자 상담 010-2691-4296</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="related">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker">More Pages</div>
+            <h2 class="sec-title">권역별 출장 매입 안내</h2>
+          </div>
+          <a class="sec-link" href="index.html">엠더블유솔루션 홈으로 →</a>
+        </div>
+        <div class="rel-grid">
+          <a class="rel-card" href="ansan-sihwa.html">
+            <span class="rel-kicker">Ansan · Sihwa</span>
+            <span class="rel-title">안산·시화공단 출장 매입</span>
+            <span class="rel-desc">반월공단·시화공단·정왕동·시화MTV·화성 권역 출장 매입 안내</span>
+            <span class="rel-arrow">바로가기 →</span>
+          </a>
+          <a class="rel-card" href="incheon-namdong.html">
+            <span class="rel-kicker">Incheon</span>
+            <span class="rel-title">인천·남동공단 출장 매입</span>
+            <span class="rel-desc">남동공단·청라·부평·서구·검단 권역 출장 매입 안내</span>
+            <span class="rel-arrow">바로가기 →</span>
+          </a>
+          <a class="rel-card" href="seongju-gyeongbuk.html">
+            <span class="rel-kicker">Gyeongbuk</span>
+            <span class="rel-title">성주·대구·구미·창원 매입</span>
+            <span class="rel-desc">영남 영업소 기준 경북·대구·경상권 출장·택배 매입 안내</span>
+            <span class="rel-arrow">바로가기 →</span>
+          </a>
+          <a class="rel-card" href="index.html#prices">
+            <span class="rel-kicker">Home</span>
+            <span class="rel-title">오늘의 매입 단가표</span>
+            <span class="rel-desc">홈페이지에서 5개 품목 단가와 날짜별 변동 내역을 확인하세요</span>
+            <span class="rel-arrow">바로가기 →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      엠더블유솔루션 (MW SOLUTION) · 폐초경 · 특수금속 전문 매입<br />
+      경기 본점: 경기도 안산시 상록구 장상동 3-65 (010-2691-4296) · 영남 영업소: 경상북도 성주군 선남면 나선로 1002-31 (010-2691-4296)
+      <p class="foot-biz">
+        <span>상호: 엠더블유솔루션</span>
+        <span>대표: 윤명원</span>
+        <span>사업자등록번호: 829-22-02401</span>
+        <span>무역업고유번호: 제10842874호 (한국무역협회)</span>
+        <span>문의: 010-2691-4296</span>
+      </p>
+      <div class="foot-links">
+        <a href="items-price-guide.html">품목·단가 안내</a>
+        <a href="ansan-sihwa.html">안산·시화 출장</a>
+        <a href="incheon-namdong.html">인천·남동 출장</a>
+        <a href="seongju-gyeongbuk.html">성주·경상 출장</a>
+        <a href="https://blog.naver.com/mwsolution-" target="_blank" rel="noopener noreferrer">네이버 블로그</a>
+        <a href="https://www.daangn.com/kr/local-profile/%EC%97%A0%EB%8D%94%EB%B8%94%EC%9C%A0%EC%86%94%EB%A3%A8%EC%85%98-1wsfqwty535k/" target="_blank" rel="noopener noreferrer">당근 비즈프로필</a>
+        <a href="index.html#apply">매입 접수 신청</a>
+      </div>
+      <div class="foot-view">
+        <button type="button" class="foot-view-toggle js-view-toggle" data-label-mobile="PC 버전 보기" data-label-pc="모바일 버전 보기" aria-label="PC 버전으로 보기">PC 버전 보기</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="bottom-bar">
+    <div class="bottom-inner">
+      <a href="tel:01026914296" class="bar-call">전화 상담</a>
+      <a href="sms:01026914296" class="bar-sms">문자 상담</a>
+      <a href="index.html#apply" class="bar-apply">매입 접수 신청</a>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var api = window.mwViewMode;
+      if (!api) return;
+      var buttons = document.querySelectorAll('.js-view-toggle');
+      function render(mode) {
+        var isPc = mode === 'pc';
+        buttons.forEach(function (btn) {
+          btn.textContent = isPc ? btn.dataset.labelPc : btn.dataset.labelMobile;
+          btn.setAttribute('aria-label', isPc ? '모바일 버전으로 보기' : 'PC 버전으로 보기');
+        });
+      }
+      var current = api.applySaved();
+      render(current);
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          current = api.set(current === 'pc' ? 'mobile' : 'pc');
+          render(current);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
